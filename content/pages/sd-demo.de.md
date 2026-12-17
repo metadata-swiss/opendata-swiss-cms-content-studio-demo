@@ -1,58 +1,70 @@
 ---
 title: Swiss Design System Blöcke
+fullWidth: false
 heading: Swiss Design System Blöcke
+mainMenu: false
 subHeading: Alle Blöcke, die im Editor zur Verfügung stehen.
 ---
 
 ## Text und Bild
 
-::SdTextImage{title="Offene Daten nutzen" image-position="right" image-size="medium" image="/cms/ogd-parapente.jpg" image-alt="Gleitschirm über den Alpen"}
+::sd-text-image{image-position="right" image-size="medium" title="Offene Daten nutzen"}
 Auf opendata.swiss finden Sie Datensätze von Bund, Kantonen und Gemeinden. Die Daten sind frei verfügbar und können für eigene Anwendungen genutzt werden.
 
+#image
+![Gleitschirm über den Alpen](/cms/ogd-parapente.jpg)
 ::
 
 ## Drei Spalten
 
-::OdsSection{title="Unsere Angebote" layout="grid--responsive-cols-3"}
-:::SdColumn
-### Daten finden
+::ods-section{layout="grid--responsive-cols-3" title="Unsere Angebote"}
+  :::sd-column
+  ### Daten finden
 
-Durchsuchen Sie Kategorien, Themen und Organisationen.
+  Durchsuchen Sie Kategorien, Themen und Organisationen.
 
-:::SdBtn{label="Zu den Datensätzen" href="/datasets" variant="outline"}
-:::
-:::
+    ::::sd-btn{href="/datasets" label="Zu den Datensätzen" variant="outline"}
+    ::::
+  :::
 
-:::SdColumn
-### Daten publizieren
+  :::sd-column
+  ### Daten publizieren
 
-Machen Sie Ihre Daten der Öffentlichkeit zugänglich.
+  Machen Sie Ihre Daten der Öffentlichkeit zugänglich.
 
-:::SdBtn{label="Zum Handbuch" href="/handbook" variant="outline"}
-:::
-:::
+    ::::sd-btn{href="/handbook" label="Zum Handbuch" variant="outline"}
+    ::::
+  :::
 
-:::SdColumn
-### Mitmachen
+  :::sd-column
+  ### Mitmachen
 
-Teilen Sie Ihre Anwendung mit der Community.
+  Teilen Sie Ihre Anwendung mit der Community.
 
-:::SdBtn{label="Kontakt" href="/contact" variant="outline"}
-:::
-:::
+    ::::sd-btn{href="/contact" label="Kontakt" variant="outline"}
+    ::::
+  :::
 ::
 
 ## Zitat
 
-::SdQuoteSection{quote="Offene Daten sind die Grundlage für Innovation und Transparenz." author="Geschäftsstelle OGD" background="secondary-50"}
+::sd-quote-section{author="Geschäftsstelle OGD" background="secondary-50" quote="Offene Daten sind die Grundlage für Innovation und Transparenz."}
 ::
 
 ## Downloads
 
-::SdDownloadItem{title="Handbuch Logo" url="/cms/handbook_logo.png" type="PNG" date="17.12.2026" size="12 KB" description="Logo des opendata.swiss Handbuchs"}
+::sd-download-item
+---
+date: 17.12.2026
+description: Logo des opendata.swiss Handbuchs
+size: 12 KB
+title: Handbuch Logo
+type: PNG
+url: /cms/handbook_logo.png
+---
 ::
 
 ## Button
 
-::SdBtn{label="Mehr erfahren" href="/about"}
+::sd-btn{href="/about" label="Mehr erfahren"}
 ::

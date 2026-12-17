@@ -1,18 +1,19 @@
 ---
 title: Interview — Explorer et enseigner l’Open Data avec Julien Raemy
-date: 2026-03-12
-subHeading: Derrière les données ouvertes, il y a des histoires, des idées et
-  surtout des personnes passionnées qui veulent rendre le savoir accessible à
-  tous. Julien Raemy, enseignant engagé et spécialiste de l’open data, incarne
-  parfaitement cette philosophie.
+date: '2026-03-12'
+description: Derrière les données ouvertes, il y a des histoires, des idées et surtout des personnes passionnées qui veulent rendre le savoir accessible à tous. Julien Raemy, enseignant engagé et spécialiste de l’open data, incarne parfaitement cette philosophie.
+pinned: false
+subHeading: Derrière les données ouvertes, il y a des histoires, des idées et surtout des personnes passionnées qui veulent rendre le savoir accessible à tous. Julien Raemy, enseignant engagé et spécialiste de l’open data, incarne parfaitement cette philosophie.
 ---
+
 Derrière les données ouvertes, il y a des histoires, des idées et surtout des personnes passionnées qui veulent rendre le savoir accessible à tous. Julien Raemy, enseignant engagé et spécialiste de l’open data, incarne parfaitement cette philosophie.
 
 Il a choisi d’ouvrir son cours [Introduction to Open Data](https://mcas-proxyweb.mcas.ms/certificate-checker?login=false&originalUrl=https%3A%2F%2Fjulsraemy.ch.mcas.ms%2Fintro-open-data%2F%3FMcasTsid%3D20892&McasCSRF=1bd1c58fc47b2a3b3f758afd497ee0ad6c2ba1cd3380955d3ed0a4b1d478d71e) à tous, parce que pour lui, la connaissance ne doit pas rester confinée aux salles de classe. Cette démarche, aussi généreuse que visionnaire, reflète son engagement pour une information partagée, libre et vivante.
 
 Dans cette interview, il nous raconte comment l’open data peut transformer notre rapport à l’information, en valorisant autant la technologie que l’éthique et la collaboration. Préparez-vous à découvrir un univers où les données deviennent un véritable moteur d’innovation, accessible à chacun.
 
-- - -
+::sd-download-item{title="test dwn" size="400"}
+::
 
 **Qu’est-ce qui vous a donné envie d’enseigner l’open data ?**
 
@@ -82,11 +83,11 @@ En les rendant accessibles, on ouvre la voie à des innovations inattendues, à 
 
 **Et pour finir, quelques questions légères et rapides...**
 
-* **Si les OGD étaient un plat traditionnel, ce serait quoi ?** 
-  “Une fondue, parce que c’est un mélange convivial où chaque ingrédient, aussi différent soit-il, s’unit pour créer quelque chose d’unique.”
-* **Si les OGD étaient un super-héros, quel serait leur super-pouvoir ?** 
-  “Ce serait « Interoperability Woman », capable de faire dialoguer et rendre compatibles des systèmes différents.”
-* **La chose la plus surprenante que vous ayez découverte dans les données gouvernementales ?** 
-  “J’adore l’application qui recense le nombre de boîtes aux lettres existantes « [Combien y a-t-il de boîtes aux lettres ?](https://mcas-proxyweb.mcas.ms/certificate-checker?login=false&originalUrl=https%3A%2F%2Fopendata.swiss.mcas.ms%2Ffr%2Fshowcase%2Fwieviele-briefkasten-gibt-es%3FMcasTsid%3D20892&McasCSRF=1bd1c58fc47b2a3b3f758afd497ee0ad6c2ba1cd3380955d3ed0a4b1d478d71e) » une question simple, mais qui illustre bien la richesse insoupçonnée des données ouvertes.”
-* **Quel serait le titre de votre autobiographie sur vos aventures dans le monde de l’OGD ?** 
-  “Open Data Beer : mes révélations entre une pression et un jeu de données.”
+- **Si les OGD étaient un plat traditionnel, ce serait quoi ?** 
+“Une fondue, parce que c’est un mélange convivial où chaque ingrédient, aussi différent soit-il, s’unit pour créer quelque chose d’unique.”
+- **Si les OGD étaient un super-héros, quel serait leur super-pouvoir ?** 
+“Ce serait « Interoperability Woman », capable de faire dialoguer et rendre compatibles des systèmes différents.”
+- **La chose la plus surprenante que vous ayez découverte dans les données gouvernementales ?** 
+“J’adore l’application qui recense le nombre de boîtes aux lettres existantes « [Combien y a-t-il de boîtes aux lettres ?](https://mcas-proxyweb.mcas.ms/certificate-checker?login=false&originalUrl=https%3A%2F%2Fopendata.swiss.mcas.ms%2Ffr%2Fshowcase%2Fwieviele-briefkasten-gibt-es%3FMcasTsid%3D20892&McasCSRF=1bd1c58fc47b2a3b3f758afd497ee0ad6c2ba1cd3380955d3ed0a4b1d478d71e) » une question simple, mais qui illustre bien la richesse insoupçonnée des données ouvertes.”
+- **Quel serait le titre de votre autobiographie sur vos aventures dans le monde de l’OGD ?** 
+“Open Data Beer : mes révélations entre une pression et un jeu de données.”

@@ -1,42 +1,35 @@
 ---
 title: Startseite
+fullWidth: true
 heading: OpenData.Swiss
-subHeading: >-
-  Willkommen auf opendata.swiss, dem nationalen Portal für offene Daten in der
-  Schweiz. Hier finden Sie tausende öffentliche Datensätze des Bundes, der
-  Kantone, der Gemeinden und Partnerinstitutionen sowie konkrete Beispiele
-  (Showcases), die ihre Wiederverwendung veranschaulichen.
-
+heroImage: https://picsum.photos/1192/894/?image=29
+mainMenu: false
+subHeading: |-
+  Willkommen auf opendata.swiss, dem nationalen Portal für offene Daten in der Schweiz. Hier finden Sie tausende öffentliche Datensätze des Bundes, der Kantone, der Gemeinden und Partnerinstitutionen sowie konkrete Beispiele (Showcases), die ihre Wiederverwendung veranschaulichen.
   Diese Website richtet sich an alle: Bürgerinnen und Bürger, Journalistinnen und Journalisten, Entwicklerinnen und Entwickler, KMU, Studierende, Lehrpersonen sowie Verwaltungen.
 
-
   ::OdsHeroSearch
-
   ::
-heroImage: https://picsum.photos/1192/894/?image=29
-fullWidth: true
 ---
 
+::ods-section{accent-color="500" layout="grid--items-5" text-color="900"}
+  :::ods-card{href="/datasets" title="🔍 Datensätze entdecken" type="highlight"}
+  Kategorien, Themen und Filter durchsuchen
+  :::
 
-::OdsSection{accent-color="500" text-color="900" layout="grid--items-5"}
-::OdsCard{type="highlight" title="🔍 Datensätze entdecken" href="/datasets"}
-Kategorien, Themen und Filter durchsuchen
-::
+  :::ods-card{href="/showcases" title="💡 Showcases entdecken und teilen" type="highlight"}
+  Sehen Sie, wie offene Daten genutzt werden, oder reichen Sie Ihren Use Case ein
+  :::
 
-::OdsCard{title="💡 Showcases entdecken und teilen" type="highlight" href="/showcases"}
-Sehen Sie, wie offene Daten genutzt werden, oder reichen Sie Ihren Use Case ein
-::
+  :::ods-card{href="/organizations" title="🏢 Organisationen erkunden" type="highlight"}
+  Erfahren Sie, welche Organisationen Daten veröffentlichen
+  :::
 
-::OdsCard{title="🏢 Organisationen erkunden" type="highlight" href="/organizations"}
-Erfahren Sie, welche Organisationen Daten veröffentlichen
-::
+  :::ods-card{href="/handbook" title="📤 Datensätze veröffentlichen" type="highlight"}
+  Machen Sie Ihre Daten der Öffentlichkeit zugänglich
+  :::
 
-::OdsCard{title="📤 Datensätze veröffentlichen" type="highlight" href="/handbook"}
-Machen Sie Ihre Daten der Öffentlichkeit zugänglich
+  :::ods-card{href="/about" title="📘 Was ist Open Government Data?" type="highlight"}
+  Grundlagen und Vorteile von OGD verstehen
+  :::
 ::
-
-::OdsCard{title="📘 Was ist Open Government Data?" type="highlight" href="/about"}
-Grundlagen und Vorteile von OGD verstehen
-::
-::
-

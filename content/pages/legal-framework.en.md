@@ -1,8 +1,9 @@
 ---
 title: Legal framework
+fullWidth: false
 heading: Use of the datasets on opendata.swiss
-subHeading: The terms of use applicable to opendata.swiss are explained [here](/terms-of-use).
 mainMenu: true
+subHeading: The terms of use applicable to opendata.swiss are explained [here](/terms-of-use).
 ---
 
 ## Limitation of liability
@@ -13,11 +14,17 @@ The authorities involved in the opendata.swiss portal expressly reserve the righ
 
 In no event will the authorities be liable for any loss or damage of a material or immaterial nature arising from access to, use or non-use of the published information, or from misuse of the connection or technical faults.
 
+| test | open | data | swiss |
+| ---- | ---- | ---- | ----- |
+| 1    | 2    | 3    | 4     |
+
 ## References and links
 
 References and links to third party websites lie outside the scope of responsibility of the authorities involved in the opendata.swiss portal. Access and use of such websites occurs entirely at the user’s own risk. The authorities involved in the opendata.swiss portal expressly state that they have no influence whatsoever over the design, content or offering of any linked site. Responsibility for information and services of linked sites rests entirely with the relevant third party. No liability can be accepted in respect of the content of such websites.
 
-## Data protection
+j'ai un idee sur /li
+
+![92](/cms/92.png)## Data protection
 
 Based on Article 13 of the Swiss Federal Constitution and the provisions of Swiss data protection legislation, everyone has the right to the protection of privacy, as well as to protection from misuse of their personal details. The authorities involved in the opendata.swiss portal comply with these provisions. Personal data is treated as strictly confidential on the opendata.swiss portal and is neither passed on nor sold to third parties.
 

@@ -5,20 +5,11 @@ pinned: false
 subHeading: Die neuesten Ergebnisse des Open Data Maturity Report liegen vor. Im Jahr 2025 hat die Schweiz ihren Erfolgskurs fortgesetzt und ihre Stellung im europäischen Open-Data-Ökosystem gefestigt.
 ---
 
-Dank gesetzlicher, technischer und organisatorischer Fortschritte wurde in der Schweiz das Prinzip «open by default», also der standardmässig freie Zugang zu Daten, gestärkt und sowohl die Qualität als auch die Wirkung (*Impact*) von Verwaltungsdaten gesteigert.
+![](/cms/ogd-parapente.jpg)
+
+Dank gesetzlicher, technischer und organisatorischer Fortschritte wurde in der Schweiz das Prinzip «open by default», also der standardmässig freie Zugang zu Daten, gestärkt und sowohl die Qualität als auch die Wirkung (*Impact*) von Verwaltu[ngsdaten gesteigert.](https://www.bluehost.com/fr/blog/comment-devenir-un-developpeur-wordpress-votre-guide-ultime/)
 
 **Die wichtigsten Ergebnisse des Berichts 2025:**
-
-::icon
-::
-
----
-
-
-
-/
-
-
 
 ✅ Open-Data-Politik: 89,8% (=)
 
@@ -28,7 +19,7 @@ Dank gesetzlicher, technischer und organisatorischer Fortschritte wurde in der S
 
 ✅ Wirkung: 78.4% (+3.4 Prozentpunkte)
 
-➡ Gesamtergebnis: 81.7% (+1.7 Prozentpunkte)
+➡️ Gesamtergebnis: 81.7% (+1.7 Prozentpunkte)
 
 ## Festigung des politischen Rahmens
 
@@ -44,17 +35,17 @@ In der Kategorie «Qualität» konnte die Schweiz erhebliche Fortschritte erziel
 
 ## Grössere Wirkung dank Veröffentlichung besonders relevanter Daten
 
-*Die vollständige Öffnung der meteorologischen und klimatologischen Daten von MeteoSchweiz ist ein wichtiger Meilenstein. Darüber hinaus baut die Schweiz die Messung der Wiederverwendbarkeit und der Wirkung von offenen Daten weiter aus (+3,4 Prozentpunkte) – unterstützt durch eine aktive Community und regelmässige Veranstaltungen.*
+Die vollständige Öffnung der meteorologischen und klimatologischen Daten von MeteoSchweiz ist ein wichtiger Meilenstein. Darüber hinaus baut die Schweiz die Messung der Wiederverwendbarkeit und der Wirkung von offenen Daten weiter aus (+3,4 Prozentpunkte) – unterstützt durch eine aktive Community und regelmässige Veranstaltungen.
 
 Die Ergebnisse des Berichts bestätigen den Erfolgskurs der Schweiz und regen zur Fortsetzung der laufenden Bemühungen an. Die Prioritäten bleiben klar:
 
-➡ die Verbreitung und Qualität von OGD stärken
+➡️ die Verbreitung und Qualität von OGD stärken
 
-➡ das nationale Portal modernisieren
+➡️ das nationale Portal modernisieren
 
-➡ die Messung der wirtschaftlichen, sozialen und ökologischen Auswirkungen verbessern
+➡️ die Messung der wirtschaftlichen, sozialen und ökologischen Auswirkungen verbessern
 
-➡ Kantone und Verwaltungseinheiten bei der kohärenten Gouvernanz im Bereich Verwaltungsdaten unterstützen
+➡️ Kantone und Verwaltungseinheiten bei der kohärenten Gouvernanz im Bereich Verwaltungsdaten unterstützen
 
 Die Schweiz orientiert sich an Best Practices, setzt auf Innovation und entwickelt ihr Open-Data-Ökosystem zum Nutzen aller weiter.
 
