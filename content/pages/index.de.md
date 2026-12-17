@@ -18,7 +18,7 @@ fullWidth: true
 ---
 
 
-::OdsSection{accentColor="500" textColor="900" layout="grid--items-5"}
+::OdsSection{accent-color="500" text-color="900" layout="grid--items-5"}
 ::OdsCard{type="highlight" title="🔍 Datensätze entdecken" href="/datasets"}
 Kategorien, Themen und Filter durchsuchen
 ::

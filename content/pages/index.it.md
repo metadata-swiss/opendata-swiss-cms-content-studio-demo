@@ -22,7 +22,7 @@ after: null
 ---
 
 
-::OdsSection{accentColor="500" textColor="900" layout="grid--items-5"}
+::OdsSection{accent-color="500" text-color="900" layout="grid--items-5"}
 ::OdsCard{type="highlight" title="🔍 Scopri i dataset" href="/datasets"}
 Esplora categorie, temi e filtri
 ::

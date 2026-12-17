@@ -36,7 +36,7 @@ folgende Aspekte besonders zu berücksichtigen:
   datenpublizierenden Organisationen zu teilen. Wir bitte Sie insbesondere Vorschläge
   für die Weiterentwicklung des Portals opendata.swiss und dessen Vorgaben zu
   formulieren und der
-  [Geschäftsstelle OGD](../../glossar/begriffe.md#term-Geschaftsstelle-Open-Government-Data-OGD)
+  [Geschäftsstelle OGD](../../glossar/begriffe#term-Geschaftsstelle-Open-Government-Data-OGD)
   mitzuteilen.
 
 Support
@@ -44,7 +44,7 @@ Support
 Sie haben noch Fragen zum Thema Organisation und Prozesse?
 [Schreiben Sie uns](mailto:opendata@bfs.admin.ch).
 
-[Nächster Schritt: Daten publizieren](../../publizieren/publizieren.md)
+[Nächster Schritt: Daten publizieren](../../publizieren/publizieren)
 
 Sie haben die Nutzungsbedingung ausgewählt, die technischen Anforderungen
 Ihres Datasets geklärt und die organisatorischen Aspekte berücksichtigt.

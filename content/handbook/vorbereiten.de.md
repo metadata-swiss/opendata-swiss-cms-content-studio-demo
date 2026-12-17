@@ -15,11 +15,11 @@ Als Erst-Publizierende erklären wir Ihnen das Wichtigste
 rund um den Prozess und unterstützen Sie bei der Identifikation
 von geeigneten Daten.
 
-### [Für Erst-Publizierende](erstpublizierende.md)
+### [Für Erst-Publizierende](erstpublizierende)
 
-> - [opendata.swiss verstehen](erstpublizierende/opendata-swiss-verstehen.md)
-> - [Dateninventar erstellen](erstpublizierende/dateninventar-erstellen.md)
+> - [opendata.swiss verstehen](erstpublizierende/opendata-swiss-verstehen)
+> - [Dateninventar erstellen](erstpublizierende/dateninventar-erstellen)
 
-### [Publikationsrichtlinien](publikationsrichtlinien.md)
+### [Publikationsrichtlinien](publikationsrichtlinien)
 
-> - [OGD-Richtlinien lesen](publikationsrichtlinien.md)
+> - [OGD-Richtlinien lesen](publikationsrichtlinien)

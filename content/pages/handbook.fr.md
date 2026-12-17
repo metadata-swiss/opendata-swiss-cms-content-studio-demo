@@ -11,7 +11,7 @@ mainMenu: false
 Dieses Handbuch hilft Personen und Organisationen dabei,
 Daten als Open Government Data (OGD) zu veröffentlichen.
 Es wird von der
-[Open Government Data (OGD)](content/glossar/begriffe.md#term-Open-Government-Data)
+[Open Government Data (OGD)](content/glossar/begriffe#term-Open-Government-Data)
 beim Bundesamt für Statistik (BFS) als Massnahme zur
 Umsetzung der Strategie
 [«Open Government Data 2019-2023»](https://www.bfs.admin.ch/bfs/de/home/dienstleistungen/ogd/strategie.html)
@@ -28,28 +28,28 @@ veröffentlichten Daten gehört ebenfalls zum Prozess. In den
 einzelnen Kapiteln finden Sie praxisnahe Anleitungen, die Sie
 durch den Prozess führen; vertiefte Informationen stehen Ihnen
 jeweils am Ende jeder Seite in Form von pdfs und Links zur
-Verfügung. Das [Glossar](content/glossar/begriffe.md) enthält
+Verfügung. Das [Glossar](content/glossar/begriffe) enthält
 Definitionen der wichtigsten Begriffe.
 
 ## Vor dem Start
 
 Erstpublizierenden empfehlen wir, sich vorab mit opendata.swiss
 vertraut zu machen. In unserer
-[kurzen Einführung für Erst-Publizierende](content/vorbereiten/erstpublizierende.md)
+[kurzen Einführung für Erst-Publizierende](content/vorbereiten/erstpublizierende)
 erhalten Sie grundlegende Informationen zum Prozess und praktische
 Hilfestellung, um beispielsweise geeignete Daten in
 Ihrer Organisation zu identifizieren. Erfahrene Datenpublizierende
-können direkt mit dem [Publikationsprozess](content/publizieren/publizieren.md) starten.
+können direkt mit dem [Publikationsprozess](content/publizieren/publizieren) starten.
 
 ### Wie möchten Sie beginnen?
 
-- [opendata.swiss verstehen – Für Erstpublizierende](content/vorbereiten/erstpublizierende/opendata-swiss-verstehen.md)
-- [Daten vorbereiten](content/vorbereiten/publikationsrichtlinien.md)
-- [Daten publizieren](content/publizieren/publizieren.md)
+- [opendata.swiss verstehen – Für Erstpublizierende](content/vorbereiten/erstpublizierende/opendata-swiss-verstehen)
+- [Daten vorbereiten](content/vorbereiten/publikationsrichtlinien)
+- [Daten publizieren](content/publizieren/publizieren)
 
 ### Sie möchten keine Daten publizieren, sondern nutzen?
 
-- [Daten nutzen](content/nutzen/nutzen.md)
+- [Daten nutzen](content/nutzen/nutzen)
 
 ## Wir unterstützen Sie. Unterstützen auch Sie uns.
 
