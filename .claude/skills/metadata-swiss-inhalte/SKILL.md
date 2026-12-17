@@ -1,6 +1,6 @@
 ---
 name: metadata-swiss-inhalte
-description: Seiten, Blogbeiträge und Handbuchartikel für metadata.swiss als Markdown-Datei schreiben, ändern, übersetzen oder umformatieren, mit den Blöcken des Swiss Design System. Verwenden, wenn jemand Inhalte für die Website erstellen oder bearbeiten möchte.
+description: Seiten, Blogbeiträge und Handbuchartikel für metadata.swiss als Markdown-Datei schreiben, ändern, übersetzen oder umformatieren, mit den Blöcken des Swiss Design System; wählt für jeden Inhalt den passenden Block. Verwenden, wenn jemand Inhalte für die Website erstellen, bearbeiten oder aus Word, Confluence oder einem anderen Text übernehmen möchte.
 ---
 
 # Inhalte für metadata.swiss schreiben
@@ -71,6 +71,39 @@ Schreibweise: `::Name{attribut="wert"}` … `::`. Ein Block in einem anderen Blo
 (`:::`). Attribute immer **klein mit Bindestrich**: `image-alt`, nicht `imageAlt`. Nur die angegebenen Werte
 verwenden. Bilder immer über `image="..."` und `image-alt="..."`, nie über `#image`.
 
+### Welcher Block wann?
+
+Grundsatz: **so viel normales Markdown wie möglich, Blöcke nur, wo sie dem Leser helfen.** Ein Blogbeitrag oder
+Handbuchartikel ist meist reiner Text mit Überschriften, Listen, Links und höchstens einem Bild oder Download.
+Blöcke sind vor allem für Übersichts- und Einstiegsseiten da.
+
+| Wenn der Inhalt … | dann |
+|---|---|
+| fortlaufender Text ist (Artikel, Erklärung, Anleitung) | normales Markdown, keine Blöcke |
+| ein einzelnes Bild zum Text hat | Markdown-Bild `![…](…)`; nur wenn Text und Bild nebeneinander stehen sollen: **SdTextImage** |
+| zwei bis vier gleichwertige Themen nebeneinander zeigt, je mit kurzem Text | **OdsSection** mit **SdColumn** |
+| auf mehrere Seiten weiterführt (je Titel, ein Satz, Link) | **OdsSection** oder **SdServicesSection** mit **OdsCard** |
+| aktuelle Meldungen manuell zeigt | **SdTopNewsSection** mit **OdsCard** |
+| die neuesten Blogbeiträge automatisch zeigen soll | **OdsSectionNews** |
+| mehrere Bilder, Videos oder Medien zeigt | **SdMediasSection** mit **SdMediaCard** |
+| eine Person, ein Team oder eine Stelle vorstellt | **SdPortraitSection** |
+| eine Aussage hervorhebt (Zitat, Stimme einer Nutzerin) | **SdQuoteSection** |
+| Fragen und Antworten oder Zusatzinfos enthält, die nicht alle lesen | **SdMoreInfosAccordionSection** mit **SdAccordionItem** |
+| eine Datei zum Herunterladen anbietet (PDF, Bericht) | **SdDownloadItem** |
+| zu einer Handlung auffordert (wichtigster nächster Schritt) | **SdBtn**, `variant="filled"`; weitere Buttons `outline` |
+| Adresse und Kontaktangaben enthält | **SdContactSection** |
+| Datensätze suchen lassen soll (Startseite) | **OdsHeroSearch** |
+| Nutzungsbedingungen eines Datensatzes erklärt | **OdsTerms** |
+| zum Anmelden im Eingabeportal auffordert | **LogInButton** |
+
+Weitere Faustregeln:
+
+- Pro Seite höchstens ein `filled`-Button pro Abschnitt; Links im Fliesstext statt Buttons, wenn sie nebenbei
+  erwähnt werden.
+- Sektionen (`Sd...Section`) nur auf Seiten mit `fullWidth: true` und nicht in Blogbeiträgen oder im Handbuch.
+- Keine Sektion für einen einzigen Satz; keine Karte ohne Link; keine Spalte ohne Überschrift.
+- Gleichartige Elemente gleich behandeln: alle Karten einer Reihe mit oder alle ohne Bild, ähnlich lange Texte.
+
 ### Sektionen (ganze Breite; Seite mit `fullWidth: true`)
 
 **SdTopNewsSection** – Überschrift und Karten nebeneinander.
@@ -114,7 +147,23 @@ Inhalt: Text und Links.
 
 **SdAccordionItem** – ein aufklappbarer Eintrag (in SdMoreInfosAccordionSection). `title` (Pflicht). Inhalt: Text.
 
-**OdsSectionNews** – die neuesten Blogbeiträge, automatisch. `title`, `max` (Zahl), `layout` wie OdsSection.
+### Spezial
+
+**OdsSectionNews** – die neuesten Blogbeiträge, automatisch (angeheftete zuerst). `title` (Pflicht), `max` (Zahl,
+z. B. `3`), `layout` wie OdsSection. Schreibweise: `::OdsSectionNews{title="Aktuell" max="3" layout="grid--responsive-cols-3"}`
+und `::`.
+
+**OdsHeroSearch** – Suchfeld für Datensätze, wie auf der Startseite. Keine Attribute: `::OdsHeroSearch` und `::`.
+
+**LogInButton** – Button «Anmelden», öffnet das Eingabeportal. Keine Attribute: `::LogInButton` und `::`.
+
+**OdsTerms** – Symbol und Erklärung einer Nutzungsbedingung. `name` (Pflicht): `open` | `by` | `ask` | `by_ask`.
+
+### Nicht verwenden
+
+- **OdsProseA, OdsProseH2, OdsProseH3, OdsProseH4, ProseImg**: Die Website verwendet sie automatisch für Links,
+  Überschriften und Bilder im Markdown. Einfach normales Markdown schreiben.
+- **OdsSectionPromotedShowcases**: Showcases werden neu gebaut; nicht verwenden.
 
 ## Beispiel: Seite
 
