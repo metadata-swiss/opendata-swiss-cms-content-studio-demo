@@ -44,5 +44,3 @@ Comprendi le basi e i vantaggi dell'OGD
 ::
 ::
 
-::OdsSectionPromotedShowcases{:showcases='[{"id":"mietpreisentwicklung-in-bern-ein-instrument-fur-mieter-stadtplaner-und-entscheidungstrager","label":"mietpreisentwicklung-in-bern-ein-instrument-fur-mieter-stadtplaner-und-entscheidungstrager"}]' title="Casi d'uso" :max='4'}
-::

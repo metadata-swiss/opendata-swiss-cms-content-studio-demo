@@ -27,7 +27,7 @@ after: terms-of-use
 
 Interessierte Anbieter öffentlicher Daten finden weitere Einzelheiten im entsprechenden Handbuch unter folgendem Link: [handbook.opendata.swiss](/handbook)
 
-[![opendata.swiss handbook logo](/img/handbook_logo.png "opendata.swiss handbook logo")](/handbook)
+[![opendata.swiss handbook logo](/cms/handbook_logo.png "opendata.swiss handbook logo")](/handbook)
 
 ## Wer verwaltet das Portal?
 

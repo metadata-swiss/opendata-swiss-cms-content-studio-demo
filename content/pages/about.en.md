@@ -28,7 +28,7 @@ after: terms-of-use
 
 Organisations interested in publishing OGD can find information in the following online manual: [handbook.opendata.swiss](/handbook)
 
-[![opendata.swiss handbook logo](/img/handbook_logo.png "opendata.swiss handbook logo")](/handbook)
+[![opendata.swiss handbook logo](/cms/handbook_logo.png "opendata.swiss handbook logo")](/handbook)
 
 ## Who manages the portal?
 
