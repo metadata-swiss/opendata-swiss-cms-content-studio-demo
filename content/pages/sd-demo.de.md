@@ -6,7 +6,7 @@ subHeading: Alle Blöcke, die im Editor zur Verfügung stehen.
 
 ## Text und Bild
 
-::SdTextImage{title="Offene Daten nutzen" image-position="right" proportion="2/3-1/3"}
+::SdTextImage{title="Offene Daten nutzen" image-position="right" image-size="medium"}
 Auf opendata.swiss finden Sie Datensätze von Bund, Kantonen und Gemeinden. Die Daten sind frei verfügbar und können für eigene Anwendungen genutzt werden.
 
 #image
