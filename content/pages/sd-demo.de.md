@@ -6,11 +6,9 @@ subHeading: Alle Blöcke, die im Editor zur Verfügung stehen.
 
 ## Text und Bild
 
-::SdTextImage{title="Offene Daten nutzen" image-position="right" image-size="medium"}
+::SdTextImage{title="Offene Daten nutzen" image-position="right" image-size="medium" image="/cms/ogd-parapente.jpg" image-alt="Gleitschirm über den Alpen"}
 Auf opendata.swiss finden Sie Datensätze von Bund, Kantonen und Gemeinden. Die Daten sind frei verfügbar und können für eigene Anwendungen genutzt werden.
 
-#image
-![Gleitschirm über den Alpen](/cms/ogd-parapente.jpg)
 ::
 
 ## Drei Spalten

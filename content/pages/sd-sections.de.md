@@ -34,30 +34,22 @@ Die Geschäftsstelle OGD unterstützt Sie.
 ::
 
 ::SdMediasSection{title="Medien"}
-:::SdMediaCard{title="Gleitschirm über den Alpen" meta-info="Bild" href="/about"}
-#image
-![Gleitschirm](/cms/ogd-parapente.jpg)
+:::SdMediaCard{title="Gleitschirm über den Alpen" meta-info="Bild" href="/about" image="/cms/ogd-parapente.jpg" image-alt="Gleitschirm"}
 :::
 
-:::SdMediaCard{title="Handbuch" meta-info="Logo" href="/handbook"}
-#image
-![Handbuch Logo](/cms/handbook_logo.png)
+:::SdMediaCard{title="Handbuch" meta-info="Logo" href="/handbook" image="/cms/handbook_logo.png" image-alt="Handbuch Logo"}
 :::
 
-:::SdMediaCard{title="Open Data" meta-info="Grafik" href="/datasets"}
-#image
-![Open Data](/cms/92.png)
+:::SdMediaCard{title="Open Data" meta-info="Grafik" href="/datasets" image="/cms/92.png" image-alt="Open Data"}
 :::
 ::
 
-::SdPortraitSection{title="Kurz vorgestellt" name="Geschäftsstelle OGD"}
+::SdPortraitSection{title="Kurz vorgestellt" name="Geschäftsstelle OGD" image="/cms/ogd-parapente.jpg" image-alt="Gleitschirm"}
 Die Geschäftsstelle Open Government Data koordiniert die Open-Data-Strategie des Bundes.
 
 - [Über uns](/about)
 - [Kontakt](/contact)
 
-#image
-![Gleitschirm](/cms/ogd-parapente.jpg)
 ::
 
 ::SdQuoteSection{quote="Offene Daten sind die Grundlage für Innovation und Transparenz." author="Geschäftsstelle OGD"}
