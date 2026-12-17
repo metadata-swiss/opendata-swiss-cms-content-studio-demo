@@ -1,29 +1,31 @@
-# Inhalte von metadata.swiss
+# Content of metadata.swiss
 
-Dieses Repository enthält die redaktionellen Inhalte der Website metadata.swiss: Seiten, Blog und Handbuch, als
-Markdown-Dateien. Die Website stellt sie mit dem Swiss Design System der Bundesverwaltung dar.
+This repository holds the editorial content of the metadata.swiss website: pages, blog and handbook, as Markdown
+files. The website renders them with the Swiss Design System of the federal administration.
 
-Wenn jemand einen Inhalt schreiben, ändern, übersetzen oder umformatieren möchte, verwende immer den Skill
-`metadata-swiss-inhalte`. Er beschreibt, welche Blöcke es gibt und welche Regeln gelten.
+Whenever someone wants to write, change, translate or reformat content, always use the skill
+`metadata-swiss-inhalte`. It describes the available blocks and the rules that apply.
 
-## Wichtigste Regeln
+## Main rules
 
-- Antworte mit einer vollständigen Datei: Dateiname und der ganze Inhalt in einem Markdown-Codeblock, damit die
-  Redaktion ihn in Nuxt Studio (Code-Editor) einfügen kann.
-- Nur die Blöcke aus dem Skill verwenden, kein HTML, keine eigenen Farben oder Schriftgrössen.
-- Fakten (Zahlen, Daten, Namen, Links) nur aus dem, was die Redaktion liefert. Nichts erfinden; wenn etwas fehlt,
-  nachfragen.
-- Bilder nur aus der Mediathek (`/cms/...`). Fotos kannst du nicht erzeugen: nach dem Pfad fragen.
-- Jede Sprache (de, fr, it, en) ist eine eigene Datei: `name.de.md`, `name.fr.md` usw.
+- Answer with a complete file: the file name and the whole content in one Markdown code block, so that editors can
+  paste it into Nuxt Studio (code editor).
+- Use only the blocks from the skill; no HTML, no custom colours or font sizes.
+- Take facts (numbers, dates, names, links) only from what the editors provide. Don't invent anything; if something
+  is missing, ask.
+- Images only from the media library (`/cms/...`). You can't create photos: ask for the path.
+- Each language (de, fr, it, en) is a separate file: `name.de.md`, `name.fr.md` and so on.
+- Write the content in the language of the file (German for `.de.md`, French for `.fr.md`, and so on), following
+  the language and style rules in the skill.
 
-## Wo die Dateien liegen
+## Where the files go
 
-| Inhalt | Ordner | Adresse auf der Website |
+| Content | Folder | Address on the website |
 |---|---|---|
-| Seiten | `content/pages/` | `/de/{name}` |
-| Blog | `content/blog/` | `/de/blog/{Jahr}-{Monat}/{name}` |
-| Handbuch | `content/handbook/` | `/de/handbook/{slug der Eltern}/{slug}` |
-| Bilder und Dateien | `public/cms/` | `/cms/{datei}` |
+| Pages | `content/pages/` | `/de/{name}` |
+| Blog | `content/blog/` | `/de/blog/{year}-{month}/{name}` |
+| Handbook | `content/handbook/` | `/de/handbook/{parent slugs}/{slug}` |
+| Images and files | `public/cms/` | `/cms/{file}` |
 
-Änderungen werden auf dem Branch `abn` gemacht und dort auf der ABN-Website geprüft. In die Produktion kommen sie
-über einen Pull Request von `abn` nach `main`.
+Changes are made on the `abn` branch and checked there on the ABN website. They reach production through a pull
+request from `abn` to `main`.
