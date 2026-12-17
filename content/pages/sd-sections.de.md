@@ -5,17 +5,6 @@ subHeading: Ganze Sektionen für Startseite und Themenseiten.
 fullWidth: true
 ---
 
-::SdHero{title="Offene Daten der Schweiz" subtitle="Das Portal für Open Government Data" meta-info="Neu" type="main-image"}
-Finden, nutzen und publizieren Sie Daten von Bund, Kantonen und Gemeinden.
-
-#cta
-:::SdBtn{label="Daten entdecken" href="/datasets"}
-:::
-
-#image
-![Gleitschirm über den Alpen](/cms/ogd-parapente.jpg)
-::
-
 ::SdTopNewsSection{title="Aktuell" columns="3"}
 :::OdsCard{title="Open Data Maturity Report 2025" href="/blog"}
 Die Schweiz bleibt dynamisch.

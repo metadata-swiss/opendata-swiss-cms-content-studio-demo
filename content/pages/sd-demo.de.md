@@ -49,18 +49,6 @@ Teilen Sie Ihre Anwendung mit der Community.
 ::SdQuoteSection{quote="Offene Daten sind die Grundlage für Innovation und Transparenz." author="Geschäftsstelle OGD" background="secondary-50"}
 ::
 
-## Häufige Fragen
-
-::SdAccordion
-:::SdAccordionItem{title="Was ist Open Government Data?"}
-Daten der öffentlichen Verwaltung, die frei zugänglich und wiederverwendbar sind.
-:::
-
-:::SdAccordionItem{title="Wer kann Daten publizieren?"}
-Alle Verwaltungseinheiten von Bund, Kantonen und Gemeinden.
-:::
-::
-
 ## Downloads
 
 ::SdDownloadItem{title="Handbuch Logo" url="/cms/handbook_logo.png" type="PNG" date="17.12.2026" size="12 KB" description="Logo des opendata.swiss Handbuchs"}
