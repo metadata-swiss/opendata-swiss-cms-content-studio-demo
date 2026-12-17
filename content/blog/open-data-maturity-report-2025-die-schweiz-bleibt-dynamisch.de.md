@@ -7,9 +7,9 @@ subHeading: Die neuesten Ergebnisse des Open Data Maturity Report liegen vor. Im
 
 ![](/cms/ogd-parapente.jpg)
 
-Dank gesetzlicher, technischer und organisatorischer Fortschritte wurde in der Schweiz das Prinzip «open by default», also der standardmässig freie Zugang zu Daten, gestärkt und sowohl die Qualität als auch die Wirkung (*Impact*) von Verwaltu[ngsdaten gesteigert.](https://www.bluehost.com/fr/blog/comment-devenir-un-developpeur-wordpress-votre-guide-ultime/)
+Dank gesetzlicher, technischer und organisatorischer Fortschritte wurde in der Schweiz das Prinzip «open by default», also der standardmässig freie Zugang zu Daten, gestärkt und sowohl die Qualität als auch die Wirkung (*Impact*) von Verwaltungsdaten gesteigert.
 
-**Die wichtigsten Ergebnisse des Berichts 2025:**
+**[Die wichtigsten Ergebnisse des Berichts 2025:](https://www.bluehost.com/fr/blog/comment-devenir-un-developpeur-wordpress-votre-guide-ultime/)**
 
 ✅ Open-Data-Politik: 89,8% (=)
 
@@ -19,7 +19,7 @@ Dank gesetzlicher, technischer und organisatorischer Fortschritte wurde in der S
 
 ✅ Wirkung: 78.4% (+3.4 Prozentpunkte)
 
-➡️ Gesamtergebnis: 81.7% (+1.7 Prozentpunkte)
+➡ Gesamtergebnis: 81.7% (+1.7 Prozentpunkte)
 
 ## Festigung des politischen Rahmens
 
@@ -39,13 +39,13 @@ Die vollständige Öffnung der meteorologischen und klimatologischen Daten von M
 
 Die Ergebnisse des Berichts bestätigen den Erfolgskurs der Schweiz und regen zur Fortsetzung der laufenden Bemühungen an. Die Prioritäten bleiben klar:
 
-➡️ die Verbreitung und Qualität von OGD stärken
+➡ die Verbreitung und Qualität von OGD stärken
 
-➡️ das nationale Portal modernisieren
+➡ das nationale Portal modernisieren
 
-➡️ die Messung der wirtschaftlichen, sozialen und ökologischen Auswirkungen verbessern
+➡ die Messung der wirtschaftlichen, sozialen und ökologischen Auswirkungen verbessern
 
-➡️ Kantone und Verwaltungseinheiten bei der kohärenten Gouvernanz im Bereich Verwaltungsdaten unterstützen
+➡ Kantone und Verwaltungseinheiten bei der kohärenten Gouvernanz im Bereich Verwaltungsdaten unterstützen
 
 Die Schweiz orientiert sich an Best Practices, setzt auf Innovation und entwickelt ihr Open-Data-Ökosystem zum Nutzen aller weiter.
 
@@ -56,3 +56,9 @@ Die Schweiz orientiert sich an Best Practices, setzt auf Innovation und entwicke
 📥 [Resultate der Schweiz](https://data.europa.eu/en/open-data-maturity/2025#country-profiles/country_CH)
 
 📥 [Factsheet](https://data.europa.eu/sites/default/files/2025-12/2025_odm_factsheet_switzerland.pdf)
+
+
+
+
+
+<https://data.europa.eu/en/open-data-maturity/2025#open-data-in-europe-2025>
