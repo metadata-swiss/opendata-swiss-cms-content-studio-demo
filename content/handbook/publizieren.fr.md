@@ -15,18 +15,6 @@ Dans ce chapitre, vous apprenez comment publier des données publiques ouvertes.
 
 Lors de votre première publication, nous vous accompagnons pas à pas tout au long de la procédure. Dans un premier temps, le [secrétariat OGD](https://handbook.opendata.swiss/fr/content/glossar/begriffe.html#term-Geschaftsstelle-Open-Government-Data-OGD) doit enregistrer la nouvelle organisation et les utilisateurs sur opendata.swiss. Cette procédure est requise pour lancer la procédure de publication.
 
-
-
-::sd-media-card
----
-title: this is the desid
-metaInfo: wgqwrg
-href: https://www.swissdesign.systems/
-image: https://www.youtube.com/watch?v=5qQ1w6gQ7L4
-class: grid grid--responsive-cols-3/4-1/4 gap--responsive
----
-::
-
 Si vous êtes déjà enregistré sur opendata.swiss en tant qu’utilisateur, passez directement au contenu pour utilisateurs enregistrés pour y sélectionner la variante de publication appropriée.
 
 ### [Avant la première publication](https://handbook.opendata.swiss/fr/content/publizieren/erstpublizierende.html)
