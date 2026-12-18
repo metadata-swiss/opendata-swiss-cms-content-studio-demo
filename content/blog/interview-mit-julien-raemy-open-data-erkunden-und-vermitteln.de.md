@@ -1,92 +1,278 @@
 ---
-title: "Interview mit Julien Raemy: Open Data erkunden und vermitteln"
-date: 2026-03-12
-subHeading: Hinter offenen Daten stecken Geschichten, Ideen und vor allem
-  passionierte Menschen, die der breiten Öffentlichkeit Wissen zugänglich machen
-  möchten. Julien Raemy, engagierter Dozent und Open-Data-Spezialist, verkörpert
-  diese Philosophie perfekt.
+title: 'UX brief: metadata.swiss prototype'
+heading: 'UX brief: metadata.swiss prototype'
+subHeading: UX and product design for the merged catalogue of opendata.swiss and I14Y.
+fullWidth: true
 ---
-Hinter offenen Daten stecken Geschichten, Ideen und vor allem passionierte Menschen, die der breiten Öffentlichkeit Wissen zugänglich machen möchten. Julien Raemy, engagierter Dozent und Open-Data-Spezialist, verkörpert diese Philosophie perfekt.
 
-Für ihn ist klar, dass Wissen nicht nur im Hörsaal vermittelt werden sollte, weshalb er seinen Kurs *[Introduction to Open Data](https://julsraemy.ch/intro-open-data/)* für alle geöffnet hat. Dieser ebenso grosszügige wie visionäre Schritt zeugt von seinem Einsatz für geteilte, frei zugängliche und lebendige Informationen.
+::ods-section{title="Project at a glance" layout="grid--responsive-cols-3"}
+  :::sd-column
+  ### metadata.swiss
 
-Im Interview erzählt er, wie offene Daten unsere Beziehung zu Informationen verändern können, da sie sowohl die Technologie als auch die Ethik und Zusammenarbeit aufwerten. Julien Raemy eröffnet uns dabei eine Welt, in der Daten zu einem echten Innovationsmotor werden, auf den alle zugreifen können.
+  The goal platform: a metadata catalogue to publish, discover and manage several resource types across organisations. It merges the functions of opendata.swiss and I14Y.
+  :::
 
-- - -
+  :::sd-column
+  ### opendata.swiss
 
-**Was hat Sie dazu inspiriert, Open Data zu unterrichten?**
+  Public open data portal with access to the data via distributions. Blog and showcases document use cases. Public UI and private/admin UI (CKAN backend, includes the admin UI for harvesting).
+  :::
 
-«Ich habe an der Haute école de gestion in Genf Informationswissenschaften studiert und dort nach meinem Abschluss als Assistent gearbeitet. Diese Institution bildet die meisten Informationsfachleute in der Westschweiz aus und ich stehe ihr noch heute nahe. Mein Interesse an der Erschliessung von Kulturerbedaten führte schliesslich dazu, dass ich während meines Doktorats an der Universität Basel den Kurs *[Introduction to Open Data](https://julsraemy.ch/intro-open-data/)* übernehmen durfte, den ich im Frühlingssemester 2024 erstmals gehalten habe.»
+  :::sd-column
+  ### I14Y
 
-**Gibt es Persönlichkeiten, die Sie im Bereich offene Daten besonders inspirieren?**
+  Interoperability platform for creating interoperability resources: concepts, codelists, mapping tables, data structures. Also a catalogue of datasets, data services and public services. Public UI and private/admin UI.
+  :::
+::
 
-«Absolut. Ich denke da an Robert Merton, einen amerikanischen Soziologen, der bereits in den 1940er-Jahren die Idee formulierte, dass die Wissenschaft dem Gemeinwohl dienen und allen zugänglich sein sollte. Der Programmierer und Aktivist Aaron Swartz verkörperte diese Vision, indem er für den freien Austausch von Wissen kämpfte, insbesondere durch den offenen Zugang zu wissenschaftlichen Veröffentlichungen. Susan Leigh Star, eine Pionierin der Erforschung unsichtbarer Infrastrukturen, hat mich mit ihrer Arbeit über Klassifikationssysteme und Wissensaustausch stark beeinflusst. Und natürlich Tim Berners-Lee, der Erfinder des World Wide Web, der den Grundstein für Linked Data gelegt hat – eine echte Revolution für die Art und Weise, wie Daten verknüpft und verbreitet werden.»
+## Scope of the design work
 
-> «Ich möchte sie dazu befähigen, in ihren zukünftigen Institutionen zu Agenten des Wandels zu werden und eine Kultur der Offenheit und des Datenaustauschs zu fördern.»
+**Purpose:** UX/product design and documentation for Swiss federal open data infrastructure. Figma files are still to be defined.
 
-**Können Sie uns erklären, was Ihr Kurs «Introduction to Open Data» genau umfasst?**
+Frontend prototyping for these objects, in order of priority (depending on capacity):
 
-«Der Kurs richtet sich an Studierende der Informationswissenschaften und verbindet Theorie und Praxis. Die Teilnehmenden erkunden die historischen, ethischen und technischen Dimensionen von Open Data, lernen aber vor allem auch, mit Datensätzen korrekt umzugehen – unabhängig davon, ob diese aus institutionellen Archiven oder Plattformen wie opendata.swiss stammen. Ich möchte sie dazu befähigen, in ihren zukünftigen Institutionen zu Agenten des Wandels zu werden und eine Kultur der Offenheit und des Datenaustauschs zu fördern.
+1. Dataset detail page
+2. Distribution detail page
+3. Catalogue/data page
+4. Organisation page
+5. My account page
+6. Homepage
+7. Showcase page
+8. Quality dashboard
+9. Dataset series detail page
+10. Dataset structures
+11. Harvester dashboard UI
 
-Um den Kurs lebendig zu gestalten, verwende ich konkrete Beispiele wie offene und standardisierte API, etwa die Spezifikationen aus den Communities International Image Interoperability Framework (IIIF) und Linked Art, die die Diffusion von digitalen Kulturerbedaten und Metadaten revolutionieren. Diese Standards veranschaulichen, wie offene Daten den Zugang zu und die Wiederverwendung von kulturellen Sammlungen verändern können. Sie ermutigen die Studierenden, entsprechende Praktiken in ihrem zukünftigen beruflichen Umfeld einzubeziehen und umzusetzen.»
+::ods-section{title="Positioning of metadata.swiss and opendata.swiss" layout="grid--responsive-cols-2"}
+  :::sd-column
+  ### metadata.swiss
 
-**Welche Schlüsselkompetenzen wollen Sie vermitteln?**
+  - **Audience:** data stewards, data modelers, developers, public administration staff
+  - **Search:** metadata-oriented (classes, properties, standards, catalogues, identifiers)
+  - **Entry point:** technical and organisational information, data cataloguing
+  :::
 
-«Ich möchte, dass die Studierenden zu Expertinnen und Experten im Erkennen von Best Practices in Bezug auf Metadaten, Formate und Lizenzen werden und vor allem die Fähigkeit zur kritischen Analyse entwickeln. Sie müssen in der Lage sein, die Qualität und Wiederverwendbarkeit von Daten einzuschätzen, die Prinzipien FAIR (Findable, Accessible, Interoperable, Reusable), CARE (Collective Benefit, Authority to Control, Responsibility, Ethics) und Collections as Data zu verstehen sowie praktische Tools wie OpenRefine zur Datenbereinigung zu beherrschen.»
+  :::sd-column
+  ### opendata.swiss
 
-> «Es stimmt, dass das Offenlegen und Strukturieren von Daten zunächst nach viel Arbeit aussieht, aber in Wirklichkeit ist es eine strategische Investition, die sich langfristig lohnt.»
+  - **Audience:** data users, researchers, journalists, businesses, general public
+  - **Search:** dataset-oriented, with topics, use cases and filtering options
+  - **Entry point:** data discovery, data use, examples, inspiration
+  :::
+::
 
-**Sie haben beschlossen, Ihre Unterlagen online für alle zugänglich zu machen. Weshalb?**
+opendata.swiss becomes a dedicated subset of metadata.swiss: a filter on the catalogue with a frontend tailored to the open data community. The gap analysis showed that the data consumers of opendata.swiss and I14Y are not the same. **Proposed sequencing:** first metadata.swiss, then its filtered version, opendata.swiss.
 
-«Ich war immer überzeugt, dass ein Kurs über Open Data selbst zugänglich sein muss. Ich teile bereits viele meiner Konferenzen und Workshops und es erscheint mir paradox, diesen Kurs unter Verschluss zu halten. Damit setze ich die im Unterricht vermittelten Werte in Bezug auf Offenheit direkt um.»
+::ods-section{title="Existing ecosystem" layout="grid--responsive-cols-3"}
+  :::ods-card{title="opendata.swiss" href="https://opendata.swiss"}
+  The production portal.
+  :::
 
-**Was sind Ihrer Meinung nach die wichtigsten jüngsten Entwicklungen im Bereich Open Data?**
+  :::ods-card{title="opendata.swiss admin UI" href="https://ckan.opendata.swiss/"}
+  CKAN backend, including harvesting.
+  :::
 
-Der Einsatz von Schichten auf Basis von maschinellem Lernen eröffnet vielversprechende Möglichkeiten für eine einfachere Datenabfrage. Ich würde dennoch dringend empfehlen, den Fokus auf Linked Open Data (LOD) basierend auf RDF (Resource Description Framework) zu legen. Nur mit kontrollierten Ontologien und Vokabularen lässt sich Wissen effizient verwalten und strukturieren. Ein Roboter kann aus solchen Daten wesentlich besser logische Schlüsse ziehen als aus herkömmlichen CSV-Dateien, selbst wenn diese sauber strukturiert sind.
+  :::ods-card{title="I14Y public UI" href="https://www.i14y.admin.ch"}
+  Public interface of the interoperability platform.
+  :::
 
-> «Wir müssen aus der Logik des A4-Dokuments ausbrechen. Gesammelte Daten sollten nicht in einem starren, isolierten Papierformat verbleiben. Daten sind heute keine statischen Dokumente mehr, sondern dynamische und vernetzte Ressourcen.»
+  :::ods-card{title="I14Y admin UI" href="https://input.i14y.admin.ch"}
+  Input portal for I14Y.
+  :::
 
-**Sehen Sie bezüglich der Nutzung von Open Data Unterschiede zwischen dem akademischen Bereich und dem öffentlichen oder privaten Sektor?**
+  :::ods-card{title="I14Y toolbox" href="https://toolbox.i14y.admin.ch/"}
+  Tools around the I14Y platform.
+  :::
 
-«Ja, die Beweggründe und die Terminologie unterscheiden sich ein wenig. Im akademischen Bereich spricht man eher von Open Research Data (ORD) und Prinzipien wie FAIR und CARE sind wichtiger als strenge rechtliche Rahmenbedingungen. Die Universitäten veröffentlichen schon länger offene Daten, aber personelle oder finanzielle Veränderungen können dazu führen, dass sich die Praxis schnell verändert – sowohl positiv als auch negativ.
+  :::ods-card{title="I14Y API console" href="https://apiconsole.i14y.admin.ch/"}
+  Explore and test the I14Y API.
+  :::
 
-Open Government Data (OGD) des öffentlichen Sektors geniessen mehr Kontinuität, weil sie mit dauerhaften öffentlichen Politiken zusammenhängen. Aus technischer Sicht ist die Praxis (Metadaten, Formate, Lizenzen) in den beiden Sektoren häufig ähnlich. Ich beobachte vor allem, dass sie sich ergänzen: ORD können sich auf OGD stützen, während OGD umgekehrt akademische Prinzipien einbeziehen können.
+  :::ods-card{title="metadata-swiss on GitHub" href="https://github.com/orgs/metadata-swiss"}
+  Repositories, including the I14Y codebase (metadata-swiss/I14Y) and the new frontend (metadata-swiss/opendata-swiss).
+  :::
+::
 
-Im Privatsektor werden nach wie vor wenige offene Daten veröffentlicht, wobei die Transparenz tendenziell zunimmt.»
+The **opendata.swiss "next" public UI** is a Nuxt/Vue 3 frontend. It is not deployed to production and serves as the skeleton for the future metadata.swiss public UI. It can be seen in the ABN environment.
 
-> «Ich würde den Schwerpunkt auf die Entwicklung und systematische Anwendung von Persistent Identifiers (PID) legen. So lassen sich mithilfe von Codebeispielen und Tutorials Ressourcen erstellen, die besser zugänglich sind und den Nutzenden das Generieren von Visualisierungen und die Integration von Daten erleichtern.»
+::ods-section{title="Web guidelines of the Confederation" layout="grid--responsive-cols-3"}
+  :::ods-card{title="What is SD Webauftritte?" href="https://intranet.edu-sdweb.admin.ch/fr/quest-ce-que-sd-webauftritte"}
+  Introduction to SD-Web.
+  :::
 
-**Haben Sie einen letzten Ratschlag für diejenigen, die Open Data in ihre Arbeit oder ihren Unterricht integrieren möchten?**
+  :::ods-card{title="Web guidelines" href="https://intranet.edu-sdweb.admin.ch"}
+  The guidelines, including the choice between standard website and Freebrand.
+  :::
 
-Das Wichtigste: Quellen immer korrekt zitieren! Nur weil die Daten offen sind, heisst das nicht, dass sie ohne Anerkennung übernommen werden sollen. Ein ethischer, kritischer und überlegter Ansatz, der Transparenz und Wiederverwendbarkeit in den Vordergrund stellt, ist deshalb grundlegend.»
+  :::ods-card{title="Swiss design system" href="https://swiss.github.io/designsystem"}
+  All directives of the design system.
+  :::
+::
 
-**Und wie würden Sie die öffentliche Verwaltung ermutigen, ihre Daten vermehrt zu öffnen?**
+Also relevant: the introduction PDF explaining the NUX concept (Einführungskurs V3.2 FR).
 
-«Es stimmt, dass das Offenlegen und Strukturieren von Daten zunächst nach viel Arbeit aussieht, aber in Wirklichkeit ist es eine strategische Investition, die sich langfristig lohnt. Wir müssen aus der Logik des A4-Dokuments ausbrechen. Gesammelte Daten sollten nicht in einem starren, isolierten Papierformat verbleiben. Daten sind heute keine statischen Dokumente mehr, sondern dynamische und vernetzte Ressourcen.
+## Handbooks and standards
 
-Indem wir sie zugänglich machen, ebnen wir den Weg für unerwartete Innovationen, interdisziplinäre Zusammenarbeit und Synergien, die weit über den ursprünglichen Rahmen der Datenerhebung hinausgehen. Die wichtigste Herausforderung besteht darin, ihre möglichst breite Wiederverwendbarkeit sicherzustellen.»
+- opendata.swiss handbook: *Willkommen – Handbuch Opendata.swiss 1.0 Dokumentation*
+- I14Y handbook: *Handbuch Interoperabilitätsplattform I14Y*
+- I14Y guide: *Leitfaden zur Veröffentlichung von Metadaten auf der Interoperabilitätsplattform – Umsetzung des Artikels 14 EMBAG*
+- Accessibility: *eCH-0059 Accessibility Standard V3.0* (eCH E-Government Standards)
 
-**Was empfehlen Sie Lesenden, die mehr wissen möchten?**
+## Detail page approach
 
-«Ich würde sagen, beginnen Sie mit Showcases, um das volle Potenzial von Open Data zu begreifen. Das [Projekt 12 Sunsets von Getty](https://12sunsets.getty.edu/map/narrative?mode=no-map&d=0.42256) ist ein grossartiges Beispiel für API und offene Daten zu einem Fotokorpus. Auf der Website meines Kurses habe ich zudem eine Liste von inspirierenden Anwendungsfällen zusammengestellt, die zeigen, wie Daten zu visuellen Geschichten werden können.»
+Three HTML prototypes exist. All detail pages follow one template, customised per resource. The page scrolls instead of using tabs.
 
-> «Der Titel meiner Autobiografie? ‹Open Data Beer: Meine Einsichten zwischen Fassbier und Datensatz›.»
+::ods-section{title="Proposed structure of a dataset detail page" layout="grid--responsive-cols-3"}
+  :::sd-column
+  ### 1. Hero section
 
-**Haben Sie neue Open-Data-Projekte in Sicht?**
+  The most important information at the top: title, description and data access (distributions and data services).
+  :::
 
-«Ja, ich arbeite mit dem Schweizerischen Bundesarchiv am Projekt LINDASnext, der Fortsetzung von LINDAS. Es soll den öffentlichen Verwaltungen ermöglichen, ihre Daten in Form von Wissensgraphen zu veröffentlichen. Dadurch sollen Verwaltungsdaten stärker vernetzt und zugänglich gemacht werden.»
+  :::sd-column
+  ### 2. Additional metadata
 
-**Wenn Sie einen Aspekt des Ökosystems Open Data verbessern könnten, welcher wäre das?**
+  Cards or sections for details, catalogues, versioning and relations.
+  :::
 
-«Ich würde den Schwerpunkt auf die Entwicklung und systematische Anwendung von Persistent Identifiers (PID) legen. So lassen sich mithilfe von Codebeispielen und Tutorials Ressourcen erstellen, die besser zugänglich sind und den Nutzenden das Generieren von Visualisierungen und die Integration von Daten erleichtern. Idealerweise würde ich dafür sorgen, dass standardmässig mit LOD gearbeitet wird, um die Vernetzung und das Verständnis der Datensätze zu verbessern.»
+  :::sd-column
+  ### 3. Right column
 
-**Zum Schluss noch ein paar kurze und spielerische Fragen...**
+  Actions (subscribe, download) and system information (lifecycle, organisation, metadata quality). This is not the metadata itself.
+  :::
+::
 
-* **Wenn OGD ein traditionelles Gericht wären, welches wäre es?**
-  «Ein Fondue, weil es ein geselliges Gericht ist, bei dem ganz unterschiedliche Zutaten zu etwas Einzigartigem verschmelzen.»
-* **Wenn OGD Superhelden wären, welche Superkraft hätten sie?**
-  «Ich würde sagen, sie wären ‹Interoperability Woman›, die in der Lage ist, unterschiedliche Systeme miteinander kommunizieren zu lassen und kompatibel zu machen.»
-* **Was war Ihre überraschendste Entdeckung bei den Verwaltungsdaten?**
-  «Ich liebe die App, die die Anzahl der vorhandenen Briefkästen erfasst: ‹[Wie viele Briefkästen gibt es?](https://opendata.swiss/de/showcase/wieviele-briefkasten-gibt-es)› Eine einfache Frage, die jedoch den enormen Reichtum offener Daten aufzeigt.»
-* **Wie würde der Titel Ihrer Autobiografie über Ihre Abenteuer in der Welt der OGD lauten?**
-  «Open Data Beer: Meine Einsichten zwischen Fassbier und Datensatz.»
+### What data users need to know quickly
+
+- **Is this the right dataset for my needs?**
+- **Who publishes it, how trustworthy is it, and under what conditions can I use it?**
+
+Suggested trust indicators: licence, data actuality, publisher or organisation. The focus remains on letting users quickly assess whether the dataset is relevant to them.
+
+::ods-section{title="User types" layout="grid--responsive-cols-3"}
+  :::sd-column
+  ### Data producers
+
+  Federal administration, cantons, communes, state-related companies, private bodies holding data of public interest; data stewards, data custodians (IT), data owners.
+
+  - Manage, publish and use metadata via UI and API
+  - Search their own and other organisations' metadata
+  - Review metadata before publication
+  - Harmonise standards between organisations
+  - Changelog, roadmap and user manual
+  :::
+
+  :::sd-column
+  ### Data consumers
+
+  Public administration, data and IT staff, citizens, researchers, students, analysts, journalists, developers, companies and start-ups, civil society.
+
+  - Search the metadata catalogue
+  - Use metadata via UI and API
+  - Submit and view showcases, read the blog
+  - Use and contribute to the application code
+  - Changelog, roadmap and user manual
+  :::
+
+  :::sd-column
+  ### Aggregators and intermediaries
+
+  Services using the catalogue: data.europa.eu, LINDAS, Visualize, voting dashboard, metadata quality dashboard.
+
+  - Use metadata via API
+  :::
+
+  :::sd-column
+  ### Policy and strategic decision makers
+
+  Data strategy and digital transformation leads, IT management, legal service, compliance.
+
+  - Monitor reused standards and harmonisation
+  - Follow digitalisation projects and quality dashboards
+  - KPIs for budgets
+  :::
+
+  :::sd-column
+  ### Platform managers
+
+  metadata.swiss team (Geschäftsstelle OGD and IOS), Zazuko.
+
+  - Run and support the platform
+  - User management
+  - Monitor metadata quality
+  :::
+
+  :::sd-column
+  ### Technical community
+
+  Portal working group, Local Data Stewards, eCH expert group.
+
+  - Feedback
+  - Platform evolution
+  - Standardisation
+  :::
+::
+
+These descriptions are still short and will be extended into personas.
+
+## Roles and permissions
+
+Five roles are defined. The prototypes add a *Delegiertes Management* flag, gated via `data-requires-delegated`.
+
+| Feature                                         | Anonymous   | DataUser | Submitter | Local Data Steward | Interoperability service |
+| ----------------------------------------------- | ----------- | -------- | --------- | ------------------ | ------------------------ |
+| Search                                          | Yes         | Yes      | Yes       | Yes                | Yes                      |
+| Download                                        | Yes         | Yes      | Yes       | Yes                | Yes                      |
+| Subscribe                                       | Yes (email) | Yes      | Yes       | Yes                | Yes                      |
+| Comments                                        | No          | Yes      | Yes       | Yes                | Yes                      |
+| Favourites                                      | No          | Yes      | Yes       | Yes                | Yes                      |
+| Submit showcase                                 | Yes         | Yes      | Yes       | Yes                | Yes                      |
+| Edit resource manually                          | No          | No       | Yes       | Yes                | Yes                      |
+| Manage harvesters                               | No          | No       | No        | Yes                | Yes                      |
+| Manage users                                    | No          | No       | No        | No                 | No                       |
+| Manage organisations                            | No          | No       | No        | No                 | Yes                      |
+| Assign roles                                    | No          | No       | No        | No                 | No                       |
+| Manage CMS (blog, handbook, showcase, homepage) | No          | No       | No        | No                 | Yes                      |
+
+::sd-more-infos-accordion-section{title="Resource documentation"}
+  :::sd-accordion-item{title="Datasets"}
+  Standard: DCAT, goal dcat-ap.ch v3.0.0. See the I14Y handbook (*Eingabefelder Datensatz*) and the opendata.swiss handbook (*DCAT-AP CH*).
+  :::
+
+  :::sd-accordion-item{title="Data services"}
+  Standard: DCAT, goal dcat-ap.ch v3.0.0. See the I14Y handbook (*Eingabefelder API*).
+  :::
+
+  :::sd-accordion-item{title="Organisations"}
+  Standards: DCAT (goal dcat-ap.ch v3.0.0) and FOAF.
+  :::
+
+  :::sd-accordion-item{title="Data structures"}
+  Standard: SHACL. See the I14Y handbook (*Felder zur Beschreibung einer Struktur*).
+  :::
+
+  :::sd-accordion-item{title="Public services"}
+  See the I14Y handbook (*Eingabefelder Behördenleistung*).
+  :::
+
+  :::sd-accordion-item{title="Concepts"}
+  See the I14Y handbook (*Eingabefelder Konzept*).
+  :::
+
+  :::sd-accordion-item{title="Mapping tables"}
+  See the I14Y handbook (*Eingabefelder Mapping-Tabelle*).
+  :::
+
+  :::sd-accordion-item{title="Showcases"}
+  Defined fields: title, subtitle, showcase URL, description, content type, dataset(s) used, theme(s), keywords, created by, GitHub account. Examples: [opendata.swiss showcases](https://opendata.swiss/de/showcase).
+  :::
+::
+
+The [I14Y MCP server](https://mcp.i14y.d.c.bfs.admin.ch/mcp) provides real records for realistic prototype content.
+
+## Open questions
+
+- How is the opendata.swiss filter modelled, and what is meant by "filter"?
+- Is the harvester dashboard UI in scope? It was discussed with Fabian and has lower priority than the frontend.
+- What should happen with the iFrame visualisations from geocat.ch (map) and LINDAS (Visualize)? Examples: [Ziegeleirohstoffe Abbau](https://opendata.swiss/de/dataset/ziegeleirohstoffe-abbau) and "Nettowerbeeinnahmen nach Pressetyp" on opendata.swiss.
+- Are the questions data users need answered on the dataset page, and their priority, part of the workshop?
