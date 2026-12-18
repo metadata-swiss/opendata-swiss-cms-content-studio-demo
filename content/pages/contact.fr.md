@@ -12,27 +12,7 @@ subHeading: |-
 
 Vous avez développé une application en réutilisant des données référencées sur opendata.swiss ? N’hésitez pas à nous contacter, afin que nous puissions vous publier dans notre catalogue d’applications.
 
-::ods-section-promoted-showcases
----
-showcases:
-  - id: test1
-    label: test1 test
----
-::
-
-::ods-card
-test2
-
-#image
-![handbook_logo](/cms/handbook_logo.png)
-::
-
-::ods-card{title="card"}
-test
-
-#image
-test2
-::
+- Écrivez à opendata(at)bfs.admin.ch
 
 ## Vous voulez fournir des données?
 
