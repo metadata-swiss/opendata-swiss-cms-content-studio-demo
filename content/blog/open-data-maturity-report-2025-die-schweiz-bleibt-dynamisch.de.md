@@ -1,65 +1,84 @@
 ---
-title: 'Open Data Maturity Report 2025: Die Schweiz bleibt dynamisch'
+title: 'Open Data Maturity Report 2025: Switzerland keeps its momentum'
 date: '2026-03-02'
 pinned: false
-subHeading: Die neuesten Ergebnisse des Open Data Maturity Report liegen vor. Im Jahr 2025 hat die Schweiz ihren Erfolgskurs fortgesetzt und ihre Stellung im europäischen Open-Data-Ökosystem gefestigt.
+subHeading: With an overall score of 81.7% in the Open Data Maturity Report 2025, Switzerland continues its progress and strengthens its position in the European open data ecosystem.
 ---
 
-![](/cms/ogd-parapente.jpg)
+![Paraglider over a Swiss mountain landscape](/cms/ogd-parapente.jpg)
 
-Dank gesetzlicher, technischer und organisatorischer Fortschritte wurde in der Schweiz das Prinzip «open by default», also der standardmässig freie Zugang zu Daten, gestärkt und sowohl die Qualität als auch die Wirkung (*Impact*) von Verwaltungsdaten gesteigert.
-
-**[Die wichtigsten Ergebnisse des Berichts 2025:](https://www.bluehost.com/fr/blog/comment-devenir-un-developpeur-wordpress-votre-guide-ultime/)**
-
-✅ Open-Data-Politik: 89,8% (=)
-
-✅ Portal: 72.4% (=)
-
-✅ Qualität: 86.2% (+3.2 Prozentpunkte)
-
-✅ Wirkung: 78.4% (+3.4 Prozentpunkte)
-
-➡ Gesamtergebnis: 81.7% (+1.7 Prozentpunkte)
-
-## Festigung des politischen Rahmens
-
-Seit 2024 gilt gemäss Artikel 10 EMBAG der Grundsatz «open by default». Damit werden das Bewusstsein und das Engagement für OGD gestärkt – in der Bundesverwaltung sowie bei ihren Partnern. Der OGD-Masterplan 2024–2027 gibt den Verwaltungseinheiten einen Rahmen zur Veröffentlichung offener Daten vor und harmonisiert die entsprechenden Praktiken.
-
-## Ein Portal im technologischen Wandel
-
-Das Portal opendata.swiss wird derzeit schrittweise auf Piveau migriert. So sollen die Interoperabilität sowie die Vielfalt der Metadaten unter Einhaltung der FAIR-Prinzipien verbessert werden. Gleichzeitig investieren auch mehrere Kantone in ihre Infrastrukturen und erweitern ihr OGD-Angebot. Dadurch entsteht ein technologischer Wandel, der die Qualität und Nutzbarkeit offener Daten schweizweit stärkt. 
-
-
-
-::video{src="https://www.youtube.com/watch?v=5qQ1w6gQ7L4" controls autoplay}
+::video{src=""}
 ::
 
-## Deutlich bessere Metadatenqualität
+Legal, technical and organisational progress in 2025 strengthened the **"open by default"** principle in Switzerland – free access to government data as the norm – while raising both the quality and the impact of published data.
 
-In der Kategorie «Qualität» konnte die Schweiz erhebliche Fortschritte erzielen (+3,2 Prozentpunkte). Diese Entwicklung ist auf drei zentrale Verbesserungen zurückzuführen: die Einführung eines nationalen Dashboards zur Metadatenqualität, die Aktualisierung des Standards DCAT-AP CH (v3) sowie die Weiterentwicklung des SHACL-Validators, der alle Metadatenangaben prüft, mit denen Datensätze beschrieben werden.
+::callout{icon="i-lucide-trophy" color="primary"}
+**Overall score 2025: 81.7%**, up 1.7 percentage points on the previous year.
+::
 
-## Grössere Wirkung dank Veröffentlichung besonders relevanter Daten
+## Results at a glance
 
-Die vollständige Öffnung der meteorologischen und klimatologischen Daten von MeteoSchweiz ist ein wichtiger Meilenstein. Darüber hinaus baut die Schweiz die Messung der Wiederverwendbarkeit und der Wirkung von offenen Daten weiter aus (+3,4 Prozentpunkte) – unterstützt durch eine aktive Community und regelmässige Veranstaltungen.
+| Dimension        | Score 2025 | Change      |
+| ---------------- | ---------- | ----------- |
+| Open data policy | 89.8%      | =           |
+| Portal           | 72.4%      | =           |
+| Quality          | 86.2%      | **+3.2 pp** |
+| Impact           | 78.4%      | **+3.4 pp** |
+| **Overall**      | **81.7%**  | **+1.7 pp** |
 
-Die Ergebnisse des Berichts bestätigen den Erfolgskurs der Schweiz und regen zur Fortsetzung der laufenden Bemühungen an. Die Prioritäten bleiben klar:
+## Four drivers of progress
 
-➡ die Verbreitung und Qualität von OGD stärken
+::card-group
+  :::card{title="A stronger policy framework" icon="i-lucide-scale"}
+  Since 2024, Article 10 of the EMOTA (Federal Act on the Use of Electronic Means for the Performance of Official Tasks) has enshrined the "open by default" principle, raising awareness of and commitment to OGD across the Federal Administration and its partners. The **OGD Master Plan 2024–2027** gives administrative units a shared framework and harmonises their publishing practices.
+  :::
 
-➡ das nationale Portal modernisieren
+  :::card{title="A portal in technological transition" icon="i-lucide-server-cog"}
+  opendata.swiss is being migrated step by step to **Piveau**, bringing better interoperability and richer metadata in line with the FAIR principles. Several cantons are also investing in their infrastructure and expanding their OGD offering.
+  :::
 
-➡ die Messung der wirtschaftlichen, sozialen und ökologischen Auswirkungen verbessern
+  :::card{title="Much better metadata" icon="i-lucide-badge-check"}
+  Three measures drive the 3.2-point gain: a **national metadata quality dashboard**, the updated **DCAT-AP CH v3** standard, and an improved **SHACL validator** that checks all the metadata describing each dataset.
+  :::
 
-➡ Kantone und Verwaltungseinheiten bei der kohärenten Gouvernanz im Bereich Verwaltungsdaten unterstützen
+  :::card{title="More impact through high-value data" icon="i-lucide-cloud-sun"}
+  The full opening of **MeteoSwiss** meteorological and climatological data is a major milestone. Switzerland is also measuring the reuse and impact of open data ever more closely, backed by an active community and regular events.
+  :::
+::
 
-Die Schweiz orientiert sich an Best Practices, setzt auf Innovation und entwickelt ihr Open-Data-Ökosystem zum Nutzen aller weiter.
+## Priorities for the years ahead
 
-**Mehr dazu:**
+The results confirm Switzerland's course. The priorities remain clear:
 
-📥 [gesamter Bericht](https://data.europa.eu/en/open-data-maturity/2025#open-data-in-europe-2025)
+1. Further strengthen the uptake and quality of OGD
+2. Modernise the national portal
+3. Better measure economic, social and environmental impact
+4. Support cantons and administrative units in building coherent data governance
 
-📥 [Resultate der Schweiz](https://data.europa.eu/en/open-data-maturity/2025#country-profiles/country_CH)
+::callout{icon="i-lucide-sparkles" color="neutral"}
+Switzerland draws on best practice, invests in innovation and keeps developing its open data ecosystem for the benefit of all.
+::
 
-📥 [Factsheet](https://data.europa.eu/sites/default/files/2025-12/2025_odm_factsheet_switzerland.pdf)
+## Find out more
 
-<https://data.europa.eu/en/open-data-maturity/2025#open-data-in-europe-2025>
+::card-group
+  :::card
+  ---
+  title: Full report 2025
+  icon: i-lucide-file-text
+  to: https://data.europa.eu/en/open-data-maturity/2025#open-data-in-europe-2025
+  target: _blank
+  ---
+  Open Data in Europe 2025 on data.europa.eu
+  :::
+
+  :::card
+  ---
+  title: Switzerland country profile
+  icon: i-lucide-map-pin
+  to: https://data.europa.eu/en/open-data-maturity/2025#country-profiles
+  target: _blank
+  ---
+  Switzerland's detailed results
+  :::
+::
