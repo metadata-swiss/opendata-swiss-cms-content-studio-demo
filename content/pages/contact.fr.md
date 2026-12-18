@@ -1,20 +1,38 @@
 ---
 title: Contact
+fullWidth: false
 heading: Vous cherchez des données?
-subHeading: >-
-  Vous êtes à la recherche de jeux de données qui ne sont pas présents dans
-  notre catalogue ? Si c’est le cas, contactez-nous pour nous en demander la
-  publication.
-
-  - Écrivez à opendata(at)bfs.admin.ch
 mainMenu: true
+subHeading: |-
+  Vous êtes à la recherche de jeux de données qui ne sont pas présents dans notre catalogue ? Si c’est le cas, contactez-nous pour nous en demander la publication.
+  - Écrivez à opendata(at)bfs.admin.ch
 ---
 
 ## Vous avez créé une application?
 
 Vous avez développé une application en réutilisant des données référencées sur opendata.swiss ? N’hésitez pas à nous contacter, afin que nous puissions vous publier dans notre catalogue d’applications.
 
-- Écrivez à opendata(at)bfs.admin.ch
+::ods-section-promoted-showcases
+---
+showcases:
+  - id: test1
+    label: test1 test
+---
+::
+
+::ods-card
+test2
+
+#image
+![handbook_logo](/cms/handbook_logo.png)
+::
+
+::ods-card{title="card"}
+test
+
+#image
+test2
+::
 
 ## Vous voulez fournir des données?
 
