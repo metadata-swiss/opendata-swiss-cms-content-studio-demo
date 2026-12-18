@@ -29,6 +29,11 @@ Seit 2024 gilt gemäss Artikel 10 EMBAG der Grundsatz «open by default». Dami
 
 Das Portal opendata.swiss wird derzeit schrittweise auf Piveau migriert. So sollen die Interoperabilität sowie die Vielfalt der Metadaten unter Einhaltung der FAIR-Prinzipien verbessert werden. Gleichzeitig investieren auch mehrere Kantone in ihre Infrastrukturen und erweitern ihr OGD-Angebot. Dadurch entsteht ein technologischer Wandel, der die Qualität und Nutzbarkeit offener Daten schweizweit stärkt. 
 
+
+
+::video{src="https://www.youtube.com/watch?v=5qQ1w6gQ7L4" controls autoplay}
+::
+
 ## Deutlich bessere Metadatenqualität
 
 In der Kategorie «Qualität» konnte die Schweiz erhebliche Fortschritte erzielen (+3,2 Prozentpunkte). Diese Entwicklung ist auf drei zentrale Verbesserungen zurückzuführen: die Einführung eines nationalen Dashboards zur Metadatenqualität, die Aktualisierung des Standards DCAT-AP CH (v3) sowie die Weiterentwicklung des SHACL-Validators, der alle Metadatenangaben prüft, mit denen Datensätze beschrieben werden.
@@ -56,9 +61,5 @@ Die Schweiz orientiert sich an Best Practices, setzt auf Innovation und entwicke
 📥 [Resultate der Schweiz](https://data.europa.eu/en/open-data-maturity/2025#country-profiles/country_CH)
 
 📥 [Factsheet](https://data.europa.eu/sites/default/files/2025-12/2025_odm_factsheet_switzerland.pdf)
-
-
-
-
 
 <https://data.europa.eu/en/open-data-maturity/2025#open-data-in-europe-2025>
