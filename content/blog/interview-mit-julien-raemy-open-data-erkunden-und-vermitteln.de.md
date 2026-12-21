@@ -1,15 +1,15 @@
 ---
 title: 'UX brief: metadata.swiss prototype'
+date: '2026-12-16'
 pinned: false
 subHeading: UX and product design for the merged catalogue of opendata.swiss and I14Y.
 heading: 'UX brief: metadata.swiss prototype'
 fullWidth: true
-date: '2026-12-16'
 ---
 
 ::ods-section{layout="grid--responsive-cols-3" title="Project at a glance"}
   :::sd-column
-  ### metadata.swiss
+  ### [metadata.swiss](http://metadata.swiss)
 
   The goal platform: a metadata catalogue to publish, discover and manage several resource types across organisations. It merges the functions of opendata.swiss and I14Y.
   :::
