@@ -4,6 +4,7 @@ pinned: false
 subHeading: UX and product design for the merged catalogue of opendata.swiss and I14Y.
 heading: 'UX brief: metadata.swiss prototype'
 fullWidth: true
+date: '2026-12-16'
 ---
 
 ::ods-section{layout="grid--responsive-cols-3" title="Project at a glance"}
