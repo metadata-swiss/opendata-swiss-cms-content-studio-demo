@@ -1,11 +1,12 @@
 ---
 title: 'UX brief: metadata.swiss prototype'
-heading: 'UX brief: metadata.swiss prototype'
+pinned: false
 subHeading: UX and product design for the merged catalogue of opendata.swiss and I14Y.
+heading: 'UX brief: metadata.swiss prototype'
 fullWidth: true
 ---
 
-::ods-section{title="Project at a glance" layout="grid--responsive-cols-3"}
+::ods-section{layout="grid--responsive-cols-3" title="Project at a glance"}
   :::sd-column
   ### metadata.swiss
 
@@ -43,7 +44,7 @@ Frontend prototyping for these objects, in order of priority (depending on capac
 10. Dataset structures
 11. Harvester dashboard UI
 
-::ods-section{title="Positioning of metadata.swiss and opendata.swiss" layout="grid--responsive-cols-2"}
+::ods-section{layout="grid--responsive-cols-2" title="Positioning of metadata.swiss and opendata.swiss"}
   :::sd-column
   ### metadata.swiss
 
@@ -63,48 +64,48 @@ Frontend prototyping for these objects, in order of priority (depending on capac
 
 opendata.swiss becomes a dedicated subset of metadata.swiss: a filter on the catalogue with a frontend tailored to the open data community. The gap analysis showed that the data consumers of opendata.swiss and I14Y are not the same. **Proposed sequencing:** first metadata.swiss, then its filtered version, opendata.swiss.
 
-::ods-section{title="Existing ecosystem" layout="grid--responsive-cols-3"}
-  :::ods-card{title="opendata.swiss" href="https://opendata.swiss"}
+::ods-section{layout="grid--responsive-cols-3" title="Existing ecosystem"}
+  :::ods-card{href="https://opendata.swiss" title="opendata.swiss"}
   The production portal.
   :::
 
-  :::ods-card{title="opendata.swiss admin UI" href="https://ckan.opendata.swiss/"}
+  :::ods-card{href="https://ckan.opendata.swiss/" title="opendata.swiss admin UI"}
   CKAN backend, including harvesting.
   :::
 
-  :::ods-card{title="I14Y public UI" href="https://www.i14y.admin.ch"}
+  :::ods-card{href="https://www.i14y.admin.ch" title="I14Y public UI"}
   Public interface of the interoperability platform.
   :::
 
-  :::ods-card{title="I14Y admin UI" href="https://input.i14y.admin.ch"}
+  :::ods-card{href="https://input.i14y.admin.ch" title="I14Y admin UI"}
   Input portal for I14Y.
   :::
 
-  :::ods-card{title="I14Y toolbox" href="https://toolbox.i14y.admin.ch/"}
+  :::ods-card{href="https://toolbox.i14y.admin.ch/" title="I14Y toolbox"}
   Tools around the I14Y platform.
   :::
 
-  :::ods-card{title="I14Y API console" href="https://apiconsole.i14y.admin.ch/"}
+  :::ods-card{href="https://apiconsole.i14y.admin.ch/" title="I14Y API console"}
   Explore and test the I14Y API.
   :::
 
-  :::ods-card{title="metadata-swiss on GitHub" href="https://github.com/orgs/metadata-swiss"}
+  :::ods-card{href="https://github.com/orgs/metadata-swiss" title="metadata-swiss on GitHub"}
   Repositories, including the I14Y codebase (metadata-swiss/I14Y) and the new frontend (metadata-swiss/opendata-swiss).
   :::
 ::
 
 The **opendata.swiss "next" public UI** is a Nuxt/Vue 3 frontend. It is not deployed to production and serves as the skeleton for the future metadata.swiss public UI. It can be seen in the ABN environment.
 
-::ods-section{title="Web guidelines of the Confederation" layout="grid--responsive-cols-3"}
-  :::ods-card{title="What is SD Webauftritte?" href="https://intranet.edu-sdweb.admin.ch/fr/quest-ce-que-sd-webauftritte"}
+::ods-section{layout="grid--responsive-cols-3" title="Web guidelines of the Confederation"}
+  :::ods-card{href="https://intranet.edu-sdweb.admin.ch/fr/quest-ce-que-sd-webauftritte" title="What is SD Webauftritte?"}
   Introduction to SD-Web.
   :::
 
-  :::ods-card{title="Web guidelines" href="https://intranet.edu-sdweb.admin.ch"}
+  :::ods-card{href="https://intranet.edu-sdweb.admin.ch" title="Web guidelines"}
   The guidelines, including the choice between standard website and Freebrand.
   :::
 
-  :::ods-card{title="Swiss design system" href="https://swiss.github.io/designsystem"}
+  :::ods-card{href="https://swiss.github.io/designsystem" title="Swiss design system"}
   All directives of the design system.
   :::
 ::
@@ -122,7 +123,7 @@ Also relevant: the introduction PDF explaining the NUX concept (Einführungskurs
 
 Three HTML prototypes exist. All detail pages follow one template, customised per resource. The page scrolls instead of using tabs.
 
-::ods-section{title="Proposed structure of a dataset detail page" layout="grid--responsive-cols-3"}
+::ods-section{layout="grid--responsive-cols-3" title="Proposed structure of a dataset detail page"}
   :::sd-column
   ### 1. Hero section
 
@@ -149,7 +150,7 @@ Three HTML prototypes exist. All detail pages follow one template, customised pe
 
 Suggested trust indicators: licence, data actuality, publisher or organisation. The focus remains on letting users quickly assess whether the dataset is relevant to them.
 
-::ods-section{title="User types" layout="grid--responsive-cols-3"}
+::ods-section{layout="grid--responsive-cols-3" title="User types"}
   :::sd-column
   ### Data producers
 
