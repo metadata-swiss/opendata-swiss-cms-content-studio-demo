@@ -33,6 +33,11 @@ Das Portal opendata.swiss wird derzeit schrittweise auf Piveau migriert. So soll
 
 In der Kategorie «Qualität» konnte die Schweiz erhebliche Fortschritte erzielen (+3,2 Prozentpunkte). Diese Entwicklung ist auf drei zentrale Verbesserungen zurückzuführen: die Einführung eines nationalen Dashboards zur Metadatenqualität, die Aktualisierung des Standards DCAT-AP CH (v3) sowie die Weiterentwicklung des SHACL-Validators, der alle Metadatenangaben prüft, mit denen Datensätze beschrieben werden.
 
+::sd-video{url="https://www.youtube.com/watch?v=5qQ1w6gQ7L4" title="test video" caption="test video"}
+::
+
+
+
 ## Grössere Wirkung dank Veröffentlichung besonders relevanter Daten
 
 Die vollständige Öffnung der meteorologischen und klimatologischen Daten von MeteoSchweiz ist ein wichtiger Meilenstein. Darüber hinaus baut die Schweiz die Messung der Wiederverwendbarkeit und der Wirkung von offenen Daten weiter aus (+3,4 Prozentpunkte) – unterstützt durch eine aktive Community und regelmässige Veranstaltungen.
