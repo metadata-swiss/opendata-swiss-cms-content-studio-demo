@@ -9,21 +9,9 @@ fullWidth: true
 
 ::ods-section{layout="grid--responsive-cols-3" title="Project at a glance"}
   :::sd-column
-  ### [metadata.swiss](http://metadata.swiss)
+  ### test section
 
-  The goal platform: a metadata catalogue to publish, discover and manage several resource types across organisations. It merges the functions of opendata.swiss and I14Y.
-  :::
-
-  :::sd-column
-  ### opendata.swiss
-
-  Public open data portal with access to the data via distributions. Blog and showcases document use cases. Public UI and private/admin UI (CKAN backend, includes the admin UI for harvesting).
-  :::
-
-  :::sd-column
-  ### I14Y
-
-  Interoperability platform for creating interoperability resources: concepts, codelists, mapping tables, data structures. Also a catalogue of datasets, data services and public services. Public UI and private/admin UI.
+  test contenue
   :::
 ::
 
