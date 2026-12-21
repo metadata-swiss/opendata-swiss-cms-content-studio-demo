@@ -1,15 +1,13 @@
 ---
 title: Ee
+date: '2026-12-25'
 description: Scenario 1 — Common core, Piveau as harvesting service, new frontend
 pinned: false
-date: '2026-12-16'
 ---
 
 Scenario 1 — Common core, Piveau as harvesting service, new frontend
 
-
-
-![](/cms/ogd-parapente.jpg){width="681" height="1"}\# [1. Scenario overview]{style="mso-ansi-language:EN-US"}
+![](/cms/ogd-parapente.jpg){width="681" height="1"}# [1. Scenario overview]{style="mso-ansi-language:EN-US"}
 
 [This scenario keeps both platforms, but gives each one a narrower and clearer role.]{style="mso-ansi-language:EN-US"}
 
@@ -34,8 +32,8 @@ Scenario 1 — Common core, Piveau as harvesting service, new frontend
 \[[metadata.swiss](http://metadata.swiss)\]\{style="font-family:Consolas;mso-fareast-font-family:Consolas;
 mso-bidi-font-family:Consolas;color:#C9AE75;mso-ansi-language:EN-US"}
 
-[project]{style="mso-ansi-language:
-EN-US"}
+[project]{style='"mso-ansi-language:
+EN-US"'}
 
 
 
@@ -55,7 +53,7 @@ EN-US"}
 
 
 
-![](file:///C:/Users/U80877~1/AppData/Local/Temp/msohtmlclip1/01/clip_image002.gif){height="2" width="681"}# 2. Architecture diagram
+!\[\](file:///C:/Users/U80877\~1/AppData/Local/Temp/msohtmlclip1/01/clip_image002.gif)\{height="2" width="681"}# 2. Architecture diagram
 
 []{style="mso-no-proof:yes"}
 
@@ -65,13 +63,11 @@ EN-US"}
 
 
 
-![](file:///C:/Users/U80877~1/AppData/Local/Temp/msohtmlclip1/01/clip_image005.gif){height="49" width="5"}[Reuse from ODSn]{style="mso-ansi-language:
-EN-US"}
+!\[\](file:///C:/Users/U80877\~1/AppData/Local/Temp/msohtmlclip1/01/clip_image005.gif)\{height="49" width="5"}[Reuse from ODSn]{style='"mso-ansi-language:
+EN-US"'}
 
-
-
-[: Piveau Hub, Consus, Metrics, the Nuxt public UI.]{style="mso-ansi-language:
-EN-US"}
+[: Piveau Hub, Consus, Metrics, the Nuxt public UI.]{style='"mso-ansi-language:
+EN-US"'}
 
 
 
@@ -87,7 +83,7 @@ EN-US"}
 
 
 
-![](file:///C:/Users/U80877~1/AppData/Local/Temp/msohtmlclip1/01/clip_image006.gif){height="2" width="681"}# 3. Technology stack
+!\[\](file:///C:/Users/U80877\~1/AppData/Local/Temp/msohtmlclip1/01/clip_image006.gif)\{height="2" width="681"}# 3. Technology stack
 
 ## [Layer]\{style="font-size:10.5pt;mso-bidi-font-size:
 
@@ -107,8 +103,8 @@ EN-US"}
 
 The main advantages
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -124,8 +120,8 @@ The main advantages
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -141,8 +137,8 @@ The main advantages
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -158,8 +154,8 @@ The main advantages
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -175,7 +171,7 @@ The main advantages
 
 
 
-![](file:///C:/Users/U80877~1/AppData/Local/Temp/msohtmlclip1/01/clip_image007.gif){height="2" width="681"}# [5. Migration plan]{style="mso-ansi-language:EN-US"}
+!\[\](file:///C:/Users/U80877\~1/AppData/Local/Temp/msohtmlclip1/01/clip_image007.gif)\{height="2" width="681"}# [5. Migration plan]{style="mso-ansi-language:EN-US"}
 
 [This migration plan is structured into three parallel workstreams. Each workstream is expected to require **1-2 developers**, with clear dependency points between semantic modelling, backend refactoring, and frontend extension.]{style="mso-ansi-language:EN-US"}
 
@@ -191,9 +187,9 @@ The main advantages
 
 
 
-[Line 3]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:
-1"}Nuxt frontend extension[]{style="mso-tab-count:
-1"}endpoint adjustments after backend
+[Line 3]{style="mso-ansi-language:EN-US"}[]{style='"mso-tab-count:
+1"'}Nuxt frontend extension[]{style='"mso-tab-count:
+1"'}endpoint adjustments after backend
 
 dev
 
@@ -203,14 +199,14 @@ refactoring
 
 
 
-![](file:///C:/Users/U80877~1/AppData/Local/Temp/msohtmlclip1/01/clip_image010.gif){height="24" width="681"}## [5.3 Detailed workstreams]{style="mso-ansi-language:EN-US"}
+!\[\](file:///C:/Users/U80877\~1/AppData/Local/Temp/msohtmlclip1/01/clip_image010.gif)\{height="24" width="681"}## [5.3 Detailed workstreams]{style="mso-ansi-language:EN-US"}
 
 ### [Line 1 - Semantic/RDF definition, Piveau integration, infrastructure, end-to-end testing]{style="mso-ansi-language:EN-US"}
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -226,8 +222,8 @@ refactoring
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -243,8 +239,8 @@ refactoring
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -260,8 +256,8 @@ refactoring
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -277,8 +273,8 @@ refactoring
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -294,8 +290,8 @@ refactoring
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -311,8 +307,8 @@ refactoring
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -328,8 +324,8 @@ refactoring
 
 
 
-[]{style="mso-bidi-font-size:10.5pt;line-height:112%;mso-ansi-language:
-EN-US"}
+[]{style='"mso-bidi-font-size:10.5pt;line-height:112%;mso-ansi-language:
+EN-US"'}
 
 
 
@@ -353,8 +349,8 @@ EN-US"}
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -370,8 +366,8 @@ EN-US"}
 
 
 
-[]{style="mso-bidi-font-size:10.5pt;
-line-height:112%"}[2.]{style="mso-list:Ignore"}[]{style='font:7.0pt "Times New Roman"'}Integrate Elasticsearch.
+[]{style='"mso-bidi-font-size:10.5pt;
+line-height:112%"'}[2.]{style="mso-list:Ignore"}[]{style='font:7.0pt "Times New Roman"'}Integrate Elasticsearch.
 
 []{style="mso-bidi-font-size:10.5pt;line-height:112%"}[3.]{style="mso-list:Ignore"}[]{style='font:7.0pt "Times New Roman"'}Refactor the backend.
 
@@ -381,8 +377,8 @@ line-height:112%"}[2.]{style="mso-list:Ignore"}[]{style='font:7.0pt "Times New R
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -398,8 +394,8 @@ line-height:112%"}[2.]{style="mso-list:Ignore"}[]{style='font:7.0pt "Times New R
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -415,11 +411,11 @@ line-height:112%"}[2.]{style="mso-list:Ignore"}[]{style='font:7.0pt "Times New R
 
 
 
-[]{style="mso-bidi-font-size:10.5pt;
-line-height:112%"}[3.]{style="mso-list:Ignore"}[]{style='font:7.0pt "Times New Roman"'}Extend the admin part.
+[]{style='"mso-bidi-font-size:10.5pt;
+line-height:112%"'}[3.]{style="mso-list:Ignore"}[]{style='font:7.0pt "Times New Roman"'}Extend the admin part.
 
-[]{style="mso-bidi-font-size:10.5pt;line-height:112%;mso-ansi-language:
-EN-US"}
+[]{style='"mso-bidi-font-size:10.5pt;line-height:112%;mso-ansi-language:
+EN-US"'}
 
 
 
@@ -439,7 +435,7 @@ EN-US"}
 
 
 
-![](file:///C:/Users/U80877~1/AppData/Local/Temp/msohtmlclip1/01/clip_image002.gif){height="2" width="681"}# [6. Team and resources / costs]{style="mso-ansi-language:EN-US"}
+!\[\](file:///C:/Users/U80877\~1/AppData/Local/Temp/msohtmlclip1/01/clip_image002.gif)\{height="2" width="681"}# [6. Team and resources / costs]{style="mso-ansi-language:EN-US"}
 
 [Team composition (indicative):]{style="mso-ansi-language:EN-US"}
 
@@ -449,11 +445,9 @@ EN-US"}
 
 
 
-![](file:///C:/Users/U80877~1/AppData/Local/Temp/msohtmlclip1/01/clip_image011.gif){height="5" width="5"}[]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}1–2 **.NET backend search/integration engines \*\* engi**er\*\* for I14Y CORE refactoring and API compatibility. for Elasticsearch indexing, relevance and synchronisation.
+!\[\](file:///C:/Users/U80877\~1/AppData/Local/Temp/msohtmlclip1/01/clip_image011.gif)\{height="5" width="5"}[]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}1–2 **.NET backend search/integration engines \*\* engi**er\*\* for I14Y CORE refactoring and API compatibility. for Elasticsearch indexing, relevance and synchronisation.
 
-![](file:///C:/Users/U80877~1/AppData/Local/Temp/msohtmlclip1/01/clip_image012.gif){height="116" width="5"}[0.5-1 **semantic/RDF specialist** for definition of the shared graph model, URI design and SHACL alignment. data migration]{style="mso-ansi-language:EN-US"}
-
-
+!\[\](file:///C:/Users/U80877\~1/AppData/Local/Temp/msohtmlclip1/01/clip_image012.gif)\{height="116" width="5"}[0.5-1 **semantic/RDF specialist** for definition of the shared graph model, URI design and SHACL alignment. data migration]{style="mso-ansi-language:EN-US"}
 
 [0.5-1 **Piveau/harvesting engineer** for Consus, Hub and shared-store integration.]{style="mso-ansi-language:EN-US"}
 
@@ -479,10 +473,8 @@ EN-US"}
 
 
 
-![](file:///C:/Users/U80877~1/AppData/Local/Temp/msohtmlclip1/01/clip_image013.gif){height="50" width="5"}[Setup: M.]{style="mso-ansi-language:
-EN-US"}
-
-
+!\[\](file:///C:/Users/U80877\~1/AppData/Local/Temp/msohtmlclip1/01/clip_image013.gif)\{height="50" width="5"}[Setup: M.]{style='"mso-ansi-language:
+EN-US"'}
 
 [Major drivers are the I14Y CORE refactor, unified search, frontend convergence and manualobject migration.]{style="mso-ansi-language:EN-US"}
 
@@ -515,9 +507,9 @@ EN-US"}
 
 
 
-[✓✓]{style='font-family:"Segoe UI Symbol",sans-serif;mso-fareast-font-family:
-"Segoe UI Symbol";mso-bidi-font-family:"Segoe UI Symbol";mso-ansi-language:
-EN-US'}
+[✓✓]{style="'font-family:\"Segoe UI Symbol\",sans-serif;mso-fareast-font-family:
+\"Segoe UI Symbol\";mso-bidi-font-family:\"Segoe UI Symbol\";mso-ansi-language:
+EN-US'"}
 
 
 
@@ -525,9 +517,9 @@ EN-US'}
 
 
 
-[✓]{style='font-family:"Segoe UI Symbol",sans-serif;mso-fareast-font-family:
-"Segoe UI Symbol";mso-bidi-font-family:"Segoe UI Symbol";mso-ansi-language:
-EN-US'}
+[✓]{style="'font-family:\"Segoe UI Symbol\",sans-serif;mso-fareast-font-family:
+\"Segoe UI Symbol\";mso-bidi-font-family:\"Segoe UI Symbol\";mso-ansi-language:
+EN-US'"}
 
 
 
@@ -535,9 +527,9 @@ EN-US'}
 
 
 
-[◐]{style='font-family:"Segoe UI Symbol",sans-serif;mso-fareast-font-family:
-"Segoe UI Symbol";mso-bidi-font-family:"Segoe UI Symbol";mso-ansi-language:
-EN-US'}
+[◐]{style="'font-family:\"Segoe UI Symbol\",sans-serif;mso-fareast-font-family:
+\"Segoe UI Symbol\";mso-bidi-font-family:\"Segoe UI Symbol\";mso-ansi-language:
+EN-US'"}
 
 
 
@@ -545,9 +537,9 @@ EN-US'}
 
 
 
-[✗]{style='font-family:"Segoe UI Symbol",sans-serif;mso-fareast-font-family:
-"Segoe UI Symbol";mso-bidi-font-family:"Segoe UI Symbol";mso-ansi-language:
-EN-US'}
+[✗]{style="'font-family:\"Segoe UI Symbol\",sans-serif;mso-fareast-font-family:
+\"Segoe UI Symbol\";mso-bidi-font-family:\"Segoe UI Symbol\";mso-ansi-language:
+EN-US'"}
 
 
 
@@ -573,9 +565,9 @@ EN-US'}
 
 [Inheritance of Piveau]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}High, because Piveau is used mostly in its native harvesting
 
-[2]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}[✓✓]{style='font-family:"Segoe UI Symbol",sans-serif;mso-fareast-font-family:
-"Segoe UI Symbol";mso-bidi-font-family:"Segoe UI Symbol";mso-ansi-language:
-EN-US'}[releases]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}role
+[2]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}[✓✓]{style="'font-family:\"Segoe UI Symbol\",sans-serif;mso-fareast-font-family:
+\"Segoe UI Symbol\";mso-bidi-font-family:\"Segoe UI Symbol\";mso-ansi-language:
+EN-US'"}[releases]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}role
 
 [\* provisional — validate against the final functional sub-list.]{style="mso-ansi-language:EN-US"}
 
@@ -589,10 +581,10 @@ EN-US'}[releases]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}rol
 
 
 
-![](file:///C:/Users/U80877~1/AppData/Local/Temp/msohtmlclip1/01/clip_image007.gif){height="2" width="681"}# 9. Open questions
+!\[\](file:///C:/Users/U80877\~1/AppData/Local/Temp/msohtmlclip1/01/clip_image007.gif)\{height="2" width="681"}# 9. Open questions
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -608,8 +600,8 @@ EN-US'}[releases]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}rol
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -625,8 +617,8 @@ EN-US'}[releases]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}rol
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -642,8 +634,8 @@ EN-US'}[releases]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}rol
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -659,8 +651,8 @@ EN-US'}[releases]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}rol
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -676,8 +668,8 @@ EN-US'}[releases]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}rol
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -693,8 +685,8 @@ EN-US'}[releases]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}rol
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
@@ -710,8 +702,8 @@ EN-US'}[releases]{style="mso-ansi-language:EN-US"}[]{style="mso-tab-count:1"}rol
 
 
 
-[]{style="mso-bidi-font-size:
-10.5pt;line-height:112%;mso-ansi-language:EN-US"}
+[]{style='"mso-bidi-font-size:
+10.5pt;line-height:112%;mso-ansi-language:EN-US"'}
 
 
 
