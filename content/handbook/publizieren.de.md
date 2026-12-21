@@ -13,11 +13,6 @@ In diesem Kapitel erklären wir Ihnen, wie Sie Open Government Data publizieren.
 - Bei der ersten Publikation wird für alle Publikationsvarianten ein Test-Ablauf in der [«Abnahmeumgebung»](https://handbook.opendata.swiss/de/content/glossar/begriffe.html#term-Abnahmeumgebung) von opendata.swiss durchgeführt. Dies gibt datenpublizierenden Organisationen oder Personen die Möglichkeit, ihre Datasets und sämtliche weitere Informationen ausgiebig zu prüfen und allfällige Änderungen vorzunehmen. Ab der zweiten Publikation können Datenpublizierende immer wieder neue Daten selbstständig publizieren. Die Abnahmeumgebung steht jederzeit für Test-Publikationen zur Verfügung.
 - Das User-Management wird zentral von der [Geschäftsstelle OGD](https://handbook.opendata.swiss/de/content/glossar/begriffe.html#term-Geschaftsstelle-Open-Government-Data-OGD) sichergestellt. Neue Benutzerinnen und Benutzer oder Anpassungen an den bestehenden Berechtigungen sind uns daher immer zu melden.
 
-::sd-video{url="https://www.youtube.com/watch?v=5qQ1w6gQ7L4" title="test for video" caption="my test for video"}
-::
-
-
-
 Erst-Publizierende begleiten wir Schritt für Schritt durch den Prozess. Im ersten Schritt muss die [Geschäftsstelle OGD](https://handbook.opendata.swiss/de/content/glossar/begriffe.html#term-Geschaftsstelle-Open-Government-Data-OGD) die neue Organisation und Benutzer/innen auf opendata.swiss registrieren. Erst danach kann der Publikationsprozess starten.
 
 Wenn Sie bereits als Nutzerinnen oder Nutzer auf opendata.swiss registriert sind, können Sie direkt zu den Inhalten für registrierte Nutzerinnen und Nutzer springen. Dort können Sie direkt die geeignete Publikationsvariante für Ihre Daten auswählen.
